@@ -1,0 +1,2792 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Hanara Store — New Arrivals · Abayas &amp; Gowns</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#f6f4f1; --surface:#ffffff; --ink:#16130f; --muted:#6e675f;
+  --line:#e2dcd2; --gold:#8a6d4f; --gold-bright:#c3a67f; --teal:#4a382a;
+  --deep:#211a15; --stage:#e9e3da; --chip:#efe9e0; --shadow:0 30px 70px rgba(46,36,18,.20);
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#171310;--surface:#211b16;--ink:#f2ece3;--muted:#b8aa98;--line:#3a322a;
+        --gold:#cda87c;--teal:#d8c3a5;--deep:#120e0b;--stage:#e9e3da;--chip:#2c251e;
+        --shadow:0 30px 70px rgba(0,0,0,.55);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+  font-size:16.5px;line-height:1.6;font-weight:400;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+h1,h2,h3{font-family:var(--sans);font-weight:300;text-transform:uppercase;letter-spacing:.14em}
+h1 em,h2 em{font-style:normal;color:var(--gold)}
+.brand{font-family:var(--serif);font-style:italic;font-weight:600}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:none;min-height:36px}
+img{display:block;max-width:100%}
+.kicker{margin:0;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+
+/* top bar + header */
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+  background:var(--deep);color:#e9dfca;font-size:11px;font-weight:600;letter-spacing:.18em;
+  text-transform:uppercase;padding:8px clamp(16px,4vw,48px)}
+.topbar .ship{color:#fff}
+.topbar select{background:transparent;color:#e9dfca;border:1px solid #4a5a52;font:inherit;
+  letter-spacing:.14em;text-transform:uppercase;padding:3px 6px;min-height:28px}
+.topbar select option{color:#191613}
+header{position:sticky;top:0;z-index:40;display:grid;grid-template-columns:1fr auto 1fr;
+  align-items:center;gap:20px;padding:16px clamp(16px,4vw,48px);
+  background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line)}
+nav{display:flex;gap:26px}
+nav a{color:var(--ink);text-decoration:none;font-size:11.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;padding:8px 0}
+nav a:hover{color:var(--teal)}
+.brand{font-size:23px;letter-spacing:.34em;text-align:center;white-space:nowrap}
+.brand small{display:block;font-family:var(--sans);font-size:9.5px;font-weight:700;
+  letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:2px}
+.bag-btn{justify-self:end;position:relative;border:1px solid var(--ink);padding:9px 22px;
+  font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-right:5px}
+.bag-btn:hover{background:var(--ink);color:var(--bg)}
+.bag-count{position:absolute;top:-8px;right:-6px;background:var(--teal);color:#fff;
+  min-width:21px;height:21px;border-radius:50%;font-size:12px;display:grid;place-items:center;padding:0 5px}
+.sample-note{text-align:center;font-size:12.5px;color:var(--muted);padding:9px 16px;
+  border-bottom:1px solid var(--line);letter-spacing:.02em}
+.sample-note strong{color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-size:11px}
+
+/* hero */
+.hero{max-width:1440px;margin:0 auto;padding:clamp(28px,5vw,64px) clamp(16px,4vw,48px) 8px;
+  display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(54px,7.2vw,108px);line-height:.98;margin:14px 0 18px}
+.hero .lede{color:var(--muted);font-size:18px;max-width:480px;margin:0 0 30px}
+.hero-cta{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.btn-black{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;
+  padding:16px 38px;font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.btn-black:hover{background:var(--teal);color:#fff}
+.btn-line{color:var(--ink);text-decoration:none;font-size:12px;font-weight:700;
+  letter-spacing:.24em;text-transform:uppercase;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.hero-figs{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:end}
+.hero-figs figure{position:relative;margin:0;overflow:hidden;background:var(--stage)}
+.hero-figs .arch{border-radius:999px 999px 0 0}
+.hero-figs .arch img{width:100%;height:min(640px,72vh);object-fit:cover}
+.hero-figs .offset{margin-bottom:56px}
+.hero-figs .offset img{width:100%;height:min(460px,54vh);object-fit:cover}
+.hero-figs::before{content:"";position:absolute;inset:-22px auto auto -22px;width:46%;height:78%;
+  border:1px solid var(--gold-bright);border-radius:999px 999px 0 0;pointer-events:none}
+.trust{max-width:1440px;margin:36px auto 0;padding:16px clamp(16px,4vw,48px);
+  display:flex;flex-wrap:wrap;gap:10px 0;justify-content:space-between;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.trust span{padding:2px 18px 2px 0}
+.trust b{color:var(--teal);font-weight:700}
+
+/* runway */
+.runway{max-width:1440px;margin:0 auto;padding:56px clamp(16px,4vw,48px) 16px}
+.runway-head{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.runway-head h2{font-size:clamp(42px,5.4vw,72px);margin:8px 0 0;line-height:1}
+.runway-head p{margin:0;color:var(--muted);max-width:420px}
+.runway-grid{display:grid;grid-template-columns:minmax(0,1fr) 392px;gap:clamp(18px,3vw,44px);
+  align-items:start;margin-top:26px}
+.stage-wrap{position:relative}
+.stage{position:relative;height:700px;perspective:2600px;overflow:hidden;
+  background:var(--stage);border:1px solid var(--line)}
+.stage::before{content:"";position:absolute;left:50%;top:36px;transform:translateX(-50%);
+  width:min(430px,72%);height:88%;border:1px solid rgba(150,118,46,.45);
+  border-radius:999px 999px 0 0;pointer-events:none}
+.stage::after{content:"";position:absolute;left:10%;right:10%;bottom:40px;height:30px;
+  border-radius:50%;background:radial-gradient(ellipse,rgba(90,66,28,.26),transparent 70%)}
+.ring{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .95s cubic-bezier(.22,.8,.24,1)}
+.card{position:absolute;left:50%;top:50%;width:318px;aspect-ratio:2/3;margin:-238px 0 0 -159px;
+  overflow:hidden;box-shadow:var(--shadow);background:#efe4cb;
+  transform:rotateY(calc(var(--i)*60deg)) translateZ(380px);
+  transition:filter .6s,opacity .6s;backface-visibility:hidden}
+.card img{width:100%;height:100%;object-fit:cover}
+.card.dim{filter:brightness(.84) saturate(.85)}
+.card.far{opacity:.5}
+.card-caption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px 14px;color:#fff;
+  background:linear-gradient(transparent,rgba(18,15,10,.78));display:flex;flex-direction:column}
+.card-caption span{font-size:10.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#e8c987}
+.card-caption strong{font-family:var(--serif);font-size:27px;font-weight:500;line-height:1.1}
+.card .pin{position:absolute;z-index:6;width:34px;height:34px;border-radius:50%;transform:translate(-50%,-50%);
+  background:#fbf8f2;color:var(--gold);font-weight:700;font-size:14px;border:1px solid var(--gold-bright);
+  box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .4s,scale .2s}
+.card.active .pin{opacity:1;pointer-events:auto;animation:pulse 1.3s ease .35s 1}
+.card:not(.active) .pin{display:none}
+.pin:hover{scale:1.14;background:var(--teal);color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,162,75,.65)}100%{box-shadow:0 0 0 20px rgba(201,162,75,0)}}
+.controls{display:flex;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}
+.arrow{width:48px;height:48px;border-radius:50%;border:1px solid var(--ink);font-size:19px;display:grid;place-items:center}
+.arrow:hover{background:var(--ink);color:var(--bg)}
+.pause-btn{border:1px solid var(--line);padding:10px 20px;font-size:11.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;background:var(--surface)}
+.ticks{display:flex;gap:4px;margin-left:auto}
+.tick{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;
+  letter-spacing:.14em;color:var(--muted);padding:6px 7px}
+.tick-bar{width:38px;height:2px;background:var(--line);overflow:hidden;display:block}
+.tick-bar i{display:block;height:100%;width:0;background:var(--teal)}
+.tick.active{color:var(--ink)}
+.tick.active .tick-bar i{animation:fill 5s linear forwards}
+.tick.active.paused .tick-bar i{animation-play-state:paused}
+@keyframes fill{from{width:0}to{width:100%}}
+
+/* panel */
+.panel{background:var(--surface);border:1px solid var(--line);padding:28px 26px;position:sticky;top:104px}
+.look-panel{display:none}
+.look-panel.active{display:block;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.look-kicker{margin:0;font-size:11px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.look-panel h3{font-size:38px;margin:6px 0 4px;line-height:1.05}
+.look-sub{margin:0 0 6px;color:var(--muted);font-family:var(--serif);font-style:italic;font-size:19px}
+.modest{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:10px 0 4px;padding:0;
+  font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+.product{display:flex;gap:14px;padding:16px 0;border-top:1px solid var(--line);transition:background .3s}
+.product.flash{background:var(--chip)}
+.p-thumb{position:relative;width:84px;height:104px;flex:none;margin:0;overflow:hidden;background:var(--stage)}
+.p-thumb img{width:100%;height:100%;object-fit:cover}
+.p-num{position:absolute;top:6px;left:6px;width:23px;height:23px;border-radius:50%;
+  background:#fbf8f2;color:var(--gold);border:1px solid var(--gold-bright);
+  font-size:12.5px;font-weight:700;display:grid;place-items:center}
+.p-info{flex:1;min-width:0}
+.p-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.p-head h4{margin:0;font-size:16px;font-weight:600}
+.p-price{font-weight:700;color:var(--gold);white-space:nowrap}
+.p-info p{margin:2px 0 10px;color:var(--muted);font-size:13.5px}
+.p-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.sizes{display:flex;gap:6px;flex-wrap:wrap}
+.size{min-width:40px;height:36px;padding:0 10px;border:1px solid var(--line);
+  font-size:13px;background:transparent}
+.size.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.add-btn{background:var(--teal);color:#fff;padding:10px 22px;
+  letter-spacing:.18em;text-transform:uppercase;font-size:11.5px;font-weight:700}
+.add-btn:hover{background:var(--ink)}
+.bundle{margin-top:6px;border-top:1px solid var(--line);padding-top:18px}
+.bundle-price{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.bundle-price span{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.bundle-price p{margin:0;font-size:21px}
+.bundle-price s{color:var(--muted);font-size:16px}
+.bundle-btn{width:100%;margin-top:14px;background:var(--ink);color:var(--bg);padding:16px 24px;
+  letter-spacing:.22em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.bundle-btn:hover{background:var(--teal);color:#fff}
+.panel-note{margin:12px 0 0;text-align:center;color:var(--muted);font-size:12.5px}
+
+/* fitting room */
+.tryon{margin-top:72px;background:var(--deep);color:#f0e8d8;
+  padding:72px clamp(16px,4vw,48px) 80px}
+.tryon>*{max-width:1440px;margin-inline:auto}
+.tryon h2{font-size:clamp(42px,5.4vw,72px);margin:8px 0 0;line-height:1}
+.tryon h2 em{color:var(--gold-bright)}
+.tryon .lede{color:#c4b896;max-width:640px;margin:14px 0 30px}
+.tryon-grid{display:grid;grid-template-columns:420px minmax(0,1fr);gap:clamp(18px,3vw,48px);align-items:start}
+.try-stage{position:sticky;top:104px;overflow:hidden;border:1px solid #33463f;background:var(--stage)}
+.try-stage .frame{position:relative;aspect-ratio:2/3}
+.layer{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .35s}
+.layer.on{opacity:1}
+.try-summary{padding:18px 20px 20px;background:var(--surface);color:var(--ink);border-top:1px solid var(--line)}
+.try-summary p{margin:0 0 4px;font-size:15px}
+.try-summary .total{font-size:23px;font-weight:700;color:var(--gold)}
+.try-actions{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;align-items:center}
+.shuffle-btn{border:1px solid var(--ink);padding:10px 20px;
+  letter-spacing:.18em;text-transform:uppercase;font-size:11.5px;font-weight:700}
+.picker h3{font-size:28px;margin:26px 0 12px}
+.picker h3:first-child{margin-top:0}
+.picker h3 span{color:#c4b896;font-size:14px;font-family:var(--sans)}
+.thumb-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.thumb,.model-thumb{text-align:left;padding:0;display:flex;flex-direction:column;gap:5px;color:#f0e8d8}
+.thumb-img{position:relative;display:block;overflow:hidden;border:2px solid transparent;background:#f3ead8}
+.thumb-img img{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.thumb.sel .thumb-img,.model-thumb.sel .thumb-img{border-color:var(--gold-bright)}
+.thumb-name{font-size:13.5px;line-height:1.25}
+.thumb-price{font-size:13.5px;color:var(--gold-bright);font-weight:700}
+.model-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:10px}
+
+/* editorial sections */
+.section{max-width:1440px;margin:0 auto;padding:72px clamp(16px,4vw,48px) 8px}
+.section h2{font-size:clamp(38px,4.6vw,60px);margin:8px 0 14px;line-height:1.05}
+.section .lede{color:var(--muted);max-width:620px;margin:0 0 28px}
+.atelier{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(24px,4vw,64px);align-items:center}
+.atelier figure{position:relative;margin:0;overflow:hidden;border-radius:999px 999px 0 0;background:var(--stage)}
+.atelier figure img{width:100%;height:min(620px,74vh);object-fit:cover}
+.atelier ul{list-style:none;margin:22px 0 0;padding:0}
+.atelier li{padding:14px 0;border-top:1px solid var(--line);display:flex;gap:16px}
+.atelier li b{font-family:var(--serif);font-size:21px;font-weight:500;min-width:190px}
+.atelier li span{color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px);align-items:start}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+caption{text-align:left;font-family:var(--serif);font-size:26px;padding-bottom:10px}
+th{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
+  text-align:left;padding:10px 8px 8px 0;border-bottom:1px solid var(--ink)}
+td{padding:11px 8px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+.table-note{color:var(--muted);font-size:13.5px;margin:14px 0 0}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.review{padding:26px 28px 6px 0}
+.review+.review{border-left:1px solid var(--line);padding-left:28px}
+.stars{color:var(--gold);letter-spacing:.3em;font-size:14px}
+.review blockquote{margin:12px 0;font-family:var(--serif);font-size:23px;line-height:1.3}
+.review figcaption{color:var(--muted);font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.faq{max-width:860px}
+.faq details{border-top:1px solid var(--line);padding:18px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;font-family:var(--serif);font-size:24px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--gold);font-family:var(--sans);font-size:20px}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--muted);margin:10px 0 2px;max-width:720px}
+
+/* footer */
+footer{margin-top:80px;background:var(--deep);color:#e9dfca;
+  padding:64px clamp(16px,4vw,48px) 48px}
+.foot-grid{max-width:1440px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+footer .brand{color:#fff;text-align:left}
+footer p{color:#b9ab8d;max-width:380px;font-size:14.5px}
+footer h4{margin:0 0 14px;font-size:11px;font-weight:700;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--gold-bright)}
+footer a{display:block;color:#e9dfca;text-decoration:none;padding:5px 0;font-size:14.5px}
+footer a:hover{color:#fff}
+.pay{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.pay span{border:1px solid #4a5a52;padding:5px 12px;font-size:11px;font-weight:700;letter-spacing:.12em}
+.foot-base{max-width:1440px;margin:44px auto 0;padding-top:20px;border-top:1px solid #33463f;
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#b9ab8d;font-size:13px}
+
+/* bag drawer */
+.overlay{position:fixed;inset:0;background:rgba(16,13,8,.55);opacity:0;pointer-events:none;visibility:hidden;transition:opacity .3s,visibility 0s .3s;z-index:50}
+.overlay.open{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .3s,visibility 0s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(430px,92vw);z-index:60;background:var(--surface);
+  transform:translateX(105%);visibility:hidden;transition:transform .4s cubic-bezier(.22,.8,.24,1),visibility 0s .4s;
+  display:flex;flex-direction:column;padding:26px;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px),26px)}
+.drawer.open{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.22,.8,.24,1),visibility 0s}
+.drawer[hidden],.overlay[hidden]{display:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center}
+.drawer-head h3{font-size:32px;margin:0}
+.close-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);font-size:17px}
+.bag-items{flex:1;overflow:auto;margin-top:10px}
+.bag-empty{color:var(--muted);text-align:center;padding:44px 10px}
+.bag-item{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.bag-item strong{display:block;font-weight:600}
+.bag-item span{color:var(--muted);font-size:14px}
+.bag-item .right{text-align:right}
+.remove-btn{color:var(--gold);font-size:14px;text-decoration:underline;padding:4px}
+.bag-foot{border-top:1px solid var(--line);padding-top:16px}
+.bag-total{display:flex;justify-content:space-between;font-size:20px;font-weight:700;margin-bottom:12px}
+.checkout-btn{width:100%;background:var(--ink);color:var(--bg);padding:16px;
+  letter-spacing:.2em;text-transform:uppercase;font-size:12.5px;font-weight:700}
+.checkout-btn:disabled{opacity:.5;cursor:not-allowed}
+.bag-note{text-align:center;color:var(--muted);font-size:13.5px;margin:10px 0 0}
+.toast{position:fixed;left:50%;bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  transform:translate(-50%,calc(100% + 48px));width:max-content;max-width:92vw;background:var(--deep);color:#f6ecd4;
+  padding:13px 26px;z-index:70;transition:transform .4s;box-shadow:var(--shadow);max-width:92vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+
+@media (max-width:1100px){
+  .hero{grid-template-columns:1fr}
+  .hero-figs .arch img{height:min(520px,62vh)}
+  .runway-grid{grid-template-columns:1fr}
+  .panel{position:static}
+  .tryon-grid{grid-template-columns:1fr}
+  .try-stage{top:96px;max-width:480px;width:100%;margin:0 auto}
+  .stage{height:620px}
+  .card{width:292px;margin:-219px 0 0 -146px;transform:rotateY(calc(var(--i)*60deg)) translateZ(330px)}
+  .atelier,.two-col{grid-template-columns:1fr}
+  .reviews{grid-template-columns:1fr}
+  .review+.review{border-left:none;padding-left:0;border-top:1px solid var(--line)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  nav{display:none}
+  header{grid-template-columns:1fr auto}
+  .brand{text-align:left;font-size:19px}
+  .topbar .mid{display:none}
+  .stage{height:520px}
+  .card{width:244px;margin:-183px 0 0 -122px;transform:rotateY(calc(var(--i)*60deg)) translateZ(262px)}
+  .ticks{margin-left:0}
+  .tick-bar{width:24px}
+  .thumb-grid{grid-template-columns:repeat(3,1fr)}
+  .model-grid{grid-template-columns:repeat(5,1fr)}
+  .p-thumb{width:72px;height:90px}
+  .atelier li{flex-direction:column;gap:2px}
+  .atelier li b{min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  table{font-size:13.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  .ring,.layer,.drawer{transition:none}
+  .card.active .pin{animation:none}
+  .tick.active .tick-bar i{animation:none;width:100%}
+  html{scroll-behavior:auto}
+}
+
+/* Hanara Store — clean editorial direction */
+.topbar{display:grid;grid-template-columns:1fr auto 1fr;background:#111;color:#f2ece3;
+  letter-spacing:.22em;padding:9px clamp(16px,4vw,48px)}
+.topbar .ship{grid-column:2;text-align:center;font-weight:500}
+.topbar .ship u{text-underline-offset:3px}
+.topbar label{grid-column:3;justify-self:end;display:flex;gap:8px;align-items:center}
+.topbar select{border-color:#555}
+header{grid-template-columns:auto 1fr auto;background:color-mix(in srgb,var(--surface) 94%,transparent);
+  padding:10px clamp(16px,4vw,48px)}
+nav{justify-content:center;gap:clamp(18px,3.4vw,46px);flex-wrap:wrap}
+nav a{font-size:12.5px;font-weight:500;letter-spacing:.26em}
+.brand{text-align:left;font-size:40px;line-height:.9;letter-spacing:0;text-transform:lowercase}
+.brand small{display:inline-block;font-family:var(--sans);font-style:normal;font-size:11px;
+  font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--ink);
+  margin:0 0 0 10px;vertical-align:8px}
+.bag-btn{border:none;padding:10px 4px;font-weight:500;letter-spacing:.26em}
+.bag-btn:hover{background:none;color:var(--gold)}
+.bag-count{background:var(--ink);top:-9px;right:-13px}
+.sample-note{background:var(--surface)}
+.hero{max-width:none;padding:0;display:block}
+.hero-media{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#d9d0c3}
+.hero-media figure{position:relative;margin:0;overflow:hidden}
+.hero-media img{width:100%;height:min(88vh,880px);min-height:560px;object-fit:cover;object-position:center 18%}
+.hero-media::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(18,13,9,.62),transparent 46%),
+  repeating-linear-gradient(to right,transparent 0 calc(25% - 1px),rgba(255,255,255,.14) calc(25% - 1px) 25%)}
+.hero-copy{position:absolute;z-index:6;left:0;right:0;bottom:clamp(34px,7vh,76px);
+  text-align:center;color:#fff;padding:0 18px}
+.hero-copy{text-shadow:0 1px 18px rgba(18,13,9,.55)}
+.hero-copy .kicker{color:#fff}
+.hero h1{font-size:clamp(44px,8.4vw,124px);line-height:1.02;margin:10px 0 22px;
+  letter-spacing:.18em;text-indent:.18em;font-weight:300}
+.hero-cta{justify-content:center;align-items:center;gap:18px 38px}
+.btn-black{background:transparent;color:#fff;padding:6px 2px;font-size:14px;font-weight:500;
+  letter-spacing:.3em;border-bottom:1px solid #fff}
+.btn-black:hover{background:transparent;color:#e8dcc8}
+.btn-line{color:#fff;border-bottom-color:rgba(255,255,255,.65);font-size:14px;font-weight:500;letter-spacing:.3em}
+.statement{max-width:920px;margin:0 auto;text-align:center;
+  padding:clamp(52px,8vw,96px) clamp(20px,5vw,48px) clamp(40px,6vw,72px)}
+.statement h2{font-size:clamp(26px,3.6vw,44px);line-height:1.35;margin:0 0 18px}
+.statement p{color:var(--muted);font-size:18px;max-width:680px;margin:0 auto}
+.statement p b{color:var(--ink);font-weight:500}
+.trust{margin-top:0}
+.video-band{background:var(--deep);color:#f2ece3;padding:clamp(56px,8vw,96px) clamp(16px,4vw,48px)}
+.video-band>*{max-width:1180px;margin-inline:auto}
+.video-band h2{font-size:clamp(32px,4.6vw,58px);margin:8px 0 12px;line-height:1.15}
+.video-band .lede{color:#c9bba6;max-width:640px;margin:0 0 34px;font-size:17.5px}
+.video-slot{position:relative;display:block;width:100%;padding:0;text-align:center;overflow:hidden;
+  background:#2b211a;border:1px solid #4a3a2d;aspect-ratio:16/8.2;min-height:300px}
+.video-slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;opacity:.62}
+.video-slot::after{content:"";position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(16,11,8,.78),rgba(16,11,8,.12) 55%),
+  repeating-linear-gradient(to right,transparent 0 calc(12.5% - 1px),rgba(255,255,255,.10) calc(12.5% - 1px) 12.5%)}
+.video-slot-copy{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:14px;padding:28px;color:#fff}
+.play-ring{width:84px;height:84px;border:1px solid rgba(255,255,255,.85);border-radius:50%;
+  display:grid;place-items:center;font-size:26px;padding-left:5px;background:rgba(18,13,9,.35)}
+.video-slot:hover .play-ring{background:#fff;color:#16130f}
+.video-slot-title{font-size:clamp(20px,3vw,32px);font-weight:300;letter-spacing:.3em;
+  text-transform:uppercase;text-indent:.3em}
+.video-slot-sub{font-size:14.5px;letter-spacing:.12em;color:#e8dcc8;text-transform:uppercase}
+.video-slot .stage{background:linear-gradient(90deg,#e7dfd3,#f0e9dd 50%,#e7dfd3)}
+.stage::before{border-radius:0;border-color:rgba(138,109,79,.4);top:26px;height:92%}
+.card-caption strong{font-family:var(--sans);font-weight:300;text-transform:uppercase;
+  letter-spacing:.16em;font-size:22px}
+.look-panel h3{font-size:32px;line-height:1.2}
+.look-sub{font-family:var(--sans);font-style:normal;font-size:16.5px;letter-spacing:.04em}
+.lookbook-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.lookbook-card{padding:0;text-align:center;color:var(--ink)}
+.lookbook-card .lb-img{position:relative;display:block;overflow:hidden;background:var(--stage)}
+.lookbook-card img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;transition:transform .6s ease}
+.lookbook-card:hover img{transform:scale(1.04)}
+.lookbook-card .lb-num{display:block;margin-top:12px;font-size:10.5px;font-weight:500;
+  letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.lookbook-card .lb-name{display:block;margin-top:3px;font-size:13.5px;font-weight:500;
+  letter-spacing:.18em;text-transform:uppercase}
+.atelier figure{border-radius:0}
+.atelier li b{font-family:var(--sans);font-weight:500;text-transform:uppercase;
+  letter-spacing:.14em;font-size:15px;padding-top:4px}
+caption{font-family:var(--sans);font-weight:300;text-transform:uppercase;letter-spacing:.16em;font-size:21px}
+.faq summary{font-family:var(--sans);font-weight:400;letter-spacing:.06em;font-size:19px;text-transform:uppercase}
+.review blockquote{font-family:var(--serif);font-style:italic}
+footer .brand{color:#fff;font-size:44px}
+footer .brand small{color:#e9dfca}
+@media (max-width:1100px){
+  .lookbook-grid{grid-template-columns:repeat(3,1fr)}
+  .hero-media img{height:min(72vh,700px);min-height:480px}
+}
+@media (max-width:680px){
+  header{grid-template-columns:auto auto;grid-template-areas:"brand bag" "nav nav";row-gap:4px}
+  .brand{grid-area:brand;font-size:32px}
+  .brand small{vertical-align:6px;margin-left:7px}
+  .bag-btn{grid-area:bag}
+  nav{grid-area:nav;display:flex;gap:8px 20px;padding:6px 0 8px}
+  nav a{font-size:11px;letter-spacing:.2em;padding:5px 0}
+  .topbar{grid-template-columns:1fr auto}
+  .topbar .ship{grid-column:1;text-align:left}
+  .topbar label{grid-column:2}
+  .topbar label .cur-label{display:none}
+  .hero-media img{height:64vh;min-height:430px}
+  .hero h1{letter-spacing:.1em;text-indent:.1em}
+  .video-slot{aspect-ratio:4/4.6}
+  .lookbook-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* campaign film: Ken Burns editorial slideshow, ready to swap in the real film.
+   Six slides, 6s each, 1.5s crossfade, zoom in/out alternating. Pure CSS, so it
+   moves on every phone with no tap and no autoplay permission needed. */
+.film-frame{position:relative;margin:0;overflow:hidden;background:#2b211a;border:1px solid #4a3a2d;aspect-ratio:16/9}
+.film-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  object-position:center 22%;opacity:0;will-change:transform,opacity;
+  animation:kb-in 36s linear infinite;animation-delay:calc(var(--i)*6s - 1.5s)}
+.film-slide.out{animation-name:kb-out}
+.film-frame.paused .film-slide{animation-play-state:paused}
+@keyframes kb-in{
+  0%{opacity:0;transform:scale(1.03) translateY(0)}
+  4.2%{opacity:1}
+  16.7%{opacity:1}
+  20.9%{opacity:0;transform:scale(1.16) translateY(-1.6%)}
+  100%{opacity:0;transform:scale(1.16) translateY(-1.6%)}}
+@keyframes kb-out{
+  0%{opacity:0;transform:scale(1.16) translateY(-1.6%)}
+  4.2%{opacity:1}
+  16.7%{opacity:1}
+  20.9%{opacity:0;transform:scale(1.03) translateY(0)}
+  100%{opacity:0;transform:scale(1.03) translateY(0)}}
+.film-frame::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(16,11,8,.55),transparent 38%)}
+.film-caption{position:absolute;z-index:2;left:26px;bottom:20px;color:#fff;
+  font-size:12px;font-weight:500;letter-spacing:.3em;text-transform:uppercase}
+.film-toggle{position:absolute;z-index:3;right:18px;bottom:16px;width:46px;height:46px;
+  border-radius:50%;border:1px solid rgba(255,255,255,.8);color:#fff;font-size:13px;
+  background:rgba(18,13,9,.35);display:grid;place-items:center}
+.film-toggle:hover{background:#fff;color:#16130f}
+@media (max-width:680px){.film-frame{aspect-ratio:4/3}.film-caption{left:16px;bottom:14px;font-size:10.5px}}
+
+/* cinematic drift: hero breathes very slowly, look imagery zooms on touch/hover */
+.hero-media img{animation:hero-drift 30s ease-in-out infinite alternate;
+  transform-origin:50% 30%;will-change:transform}
+.hero-media figure+figure img{animation-delay:-15s}
+@keyframes hero-drift{from{transform:scale(1.01)}to{transform:scale(1.09) translateY(-1%)}}
+.lookbook-card img{transition:transform 1.4s cubic-bezier(.22,.8,.24,1)}
+.lookbook-card:hover img,.lookbook-card:focus-visible img,.lookbook-card:active img{transform:scale(1.08)}
+.card img{transition:transform 5.5s linear}
+.card.active img{transform:scale(1.07)}
+@media (prefers-reduced-motion:reduce){
+  .hero-media img,.film-slide{animation:none}
+  .film-slide:first-of-type{opacity:1}
+  .lookbook-card img,.card img{transition:none}
+  .card.active img{transform:none}
+  .film-toggle{display:none}
+}
+/* fitting room split composite: top half + bottom half, gold seam */
+.try-stage .frame{background:#e9e0d0}
+.layer{object-fit:cover}
+.top-layer{clip-path:inset(0 0 47% 0)}
+.bottom-layer{clip-path:inset(53% 0 0 0)}
+.try-stage .frame::after{content:"";position:absolute;left:0;right:0;top:53%;height:1px;
+  background:linear-gradient(to right,transparent,var(--gold-bright) 18%,var(--gold-bright) 82%,transparent);
+  z-index:4;pointer-events:none}
+
+/* ===== interactive layer: drag runway, popover, quick view, wishlist,
+   fitting-room swipe, size finder, reveal & feedback ===== */
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:90;
+  background:var(--gold-bright);transform-origin:0 50%;transform:scaleX(0);pointer-events:none}
+header.scrolled{box-shadow:0 10px 34px rgba(30,22,12,.12)}
+.header-actions{display:flex;align-items:center;gap:6px;justify-self:end}
+.wish-head{position:relative;padding:10px 8px;font-size:19px;line-height:1;color:var(--ink)}
+.wish-head:hover{color:var(--gold)}
+.wish-head .wish-count{position:absolute;top:0;right:-2px;background:var(--gold);color:#fff;
+  min-width:18px;height:18px;border-radius:50%;font-size:11px;display:grid;place-items:center;padding:0 4px}
+.wish-head .wish-count[hidden]{display:none}
+body.locked{overflow:hidden}
+html,body{overflow-x:clip}
+
+/* hero parallax */
+.hero-media{overflow:hidden}
+.hero-media figure{will-change:transform}
+.hero-copy{will-change:transform}
+
+/* runway drag */
+.stage{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;outline:none}
+.stage:focus-visible{box-shadow:inset 0 0 0 2px var(--gold)}
+.stage.dragging{cursor:grabbing}
+.stage img{-webkit-user-drag:none;pointer-events:none}
+.ring.no-trans{transition:none}
+.ring.inertia{transition:transform .85s cubic-bezier(.16,.84,.24,1)}
+.card .pin{pointer-events:auto}
+.drag-hint{position:absolute;z-index:8;left:16px;bottom:16px;display:flex;gap:8px;align-items:center;
+  background:rgba(22,17,12,.72);color:#f2e8d5;backdrop-filter:blur(6px);
+  font-size:10.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;
+  padding:9px 14px;border-radius:999px;pointer-events:none;transition:opacity .5s,transform .5s}
+.drag-hint .hint-arrows{color:var(--gold-bright);letter-spacing:.1em;animation:hint-slide 1.8s ease-in-out infinite}
+@keyframes hint-slide{0%,100%{transform:translateX(-2px)}50%{transform:translateX(2px)}}
+.drag-hint.used{opacity:0;transform:translateY(8px)}
+.drag-cursor{position:absolute;z-index:9;left:0;top:0;width:74px;height:74px;border-radius:50%;
+  background:rgba(22,17,12,.82);color:#f6ecd4;display:grid;place-items:center;text-align:center;
+  font-size:10px;font-weight:700;letter-spacing:.26em;text-indent:.26em;text-transform:uppercase;
+  pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.6);
+  transition:opacity .25s,scale .25s;backdrop-filter:blur(4px)}
+.drag-cursor.show{opacity:1}
+.drag-cursor.pressing{scale:.86}
+@media (hover:none){.drag-cursor{display:none}}
+
+/* pin popover */
+.pin-pop{position:absolute;z-index:12;width:272px;max-width:calc(100% - 24px);
+  left:var(--pop-x,50%);top:var(--pop-y,50%);transform:translate(-50%,10px) scale(.96);
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  box-shadow:var(--shadow);padding:16px;opacity:0;pointer-events:none;visibility:hidden;
+  transition:opacity .28s ease,transform .28s cubic-bezier(.22,.9,.3,1.2),visibility 0s .28s}
+.pin-pop[hidden]{display:none}
+.reveal-done{animation:none!important;opacity:1;transform:none}
+.pin-pop.open{opacity:1;pointer-events:auto;visibility:visible;transform:translate(-50%,0) scale(1);
+  transition:opacity .28s ease,transform .28s cubic-bezier(.22,.9,.3,1.2),visibility 0s}
+.pin-pop::before{content:"";position:absolute;left:50%;top:-7px;width:12px;height:12px;
+  background:var(--surface);border-left:1px solid var(--line);border-top:1px solid var(--line);
+  transform:translateX(-50%) rotate(45deg)}
+.pin-pop.above::before{top:auto;bottom:-7px;transform:translateX(-50%) rotate(225deg)}
+.pop-top{display:flex;gap:12px;align-items:flex-start}
+.pop-top img{width:58px;height:72px;object-fit:cover;flex:none;background:var(--stage)}
+.pop-top h4{margin:0;font-size:16.5px;font-weight:600;line-height:1.25;padding-right:22px}
+.pop-price{color:var(--gold);font-weight:700;margin-top:2px}
+.pop-desc{margin:10px 0 12px;color:var(--muted);font-size:13.5px;line-height:1.45}
+.pop-close{position:absolute;top:6px;right:6px;width:34px;height:34px;border-radius:50%;font-size:14px;color:var(--muted)}
+.pop-close:hover{background:var(--chip);color:var(--ink)}
+.pop-sizes{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.pop-actions{display:flex;gap:8px}
+.pop-add{flex:1;background:var(--ink);color:var(--bg);padding:12px 10px;
+  font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.pop-add:hover{background:var(--teal);color:#fff}
+.pop-view{border:1px solid var(--line);padding:12px 14px;font-size:11.5px;font-weight:700;
+  letter-spacing:.14em;text-transform:uppercase}
+.pop-view:hover{border-color:var(--ink)}
+.pop-actions .wish-btn{position:static;width:47px;height:auto;flex:none;border:1px solid var(--line);box-shadow:none;background:transparent}
+@media (max-width:680px){
+  .pin-pop{left:12px;right:12px;top:auto;bottom:82px;width:auto;transform:translateY(14px) scale(.98)}
+  .pin-pop.open{transform:none}
+  .pin-pop::before{display:none}
+  .drag-hint{left:12px;bottom:12px;font-size:9.5px;padding:8px 11px}
+}
+
+/* wishlist hearts + quick view entry on products */
+.p-thumb{cursor:zoom-in}
+.p-thumb img{transition:transform .8s cubic-bezier(.22,.8,.24,1)}
+.p-thumb:hover img{transform:scale(1.07)}
+.wish-btn{position:absolute;top:6px;right:6px;z-index:3;width:34px;height:34px;border-radius:50%;
+  background:rgba(251,248,242,.92);color:#8a6d4f;font-size:16px;display:grid;place-items:center;
+  box-shadow:0 3px 10px rgba(0,0,0,.18);transition:transform .2s,color .2s,background .2s}
+.wish-btn:hover{transform:scale(1.12)}
+.wish-btn:active{transform:scale(.9)}
+.wish-btn.on{background:var(--gold);color:#fff}
+.wish-btn.pop{animation:heart-pop .45s cubic-bezier(.22,.9,.3,1.4)}
+@keyframes heart-pop{0%{scale:1}40%{scale:1.45}100%{scale:1}}
+.qv-link{padding:6px 2px;font-size:11px;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--gold-bright)}
+.qv-link:hover{color:var(--ink)}
+.size{transition:transform .15s,background .2s,color .2s}
+.size:active{transform:scale(.92)}
+.size.sel{animation:size-pop .3s ease}
+@keyframes size-pop{0%{scale:.88}60%{scale:1.08}100%{scale:1}}
+.add-btn,.bundle-btn,.pop-add,.qv-add{transition:transform .15s,background .25s}
+.add-btn:active,.bundle-btn:active,.pop-add:active,.qv-add:active{transform:scale(.96)}
+.add-btn.added,.bundle-btn.added,.pop-add.added,.qv-add.added{background:var(--gold);color:#fff}
+.bag-count.bump{animation:bag-bump .5s cubic-bezier(.22,.9,.3,1.4)}
+@keyframes bag-bump{0%{scale:1}40%{scale:1.55}100%{scale:1}}
+.fly-dot{position:fixed;z-index:95;width:18px;height:18px;border-radius:50%;
+  background:var(--gold-bright);border:2px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.3);
+  pointer-events:none;transform:translate(-50%,-50%)}
+.bag-item{transition:opacity .25s,transform .25s}
+.bag-item.removing{opacity:0;transform:translateX(26px)}
+
+/* toast with action */
+.toast{display:flex;align-items:center;gap:18px;justify-content:center}
+.toast button{color:var(--gold-bright);font-size:11.5px;font-weight:700;letter-spacing:.18em;
+  text-transform:uppercase;border-bottom:1px solid var(--gold-bright);padding:4px 0;white-space:nowrap}
+.toast button[hidden]{display:none}
+
+/* quick view */
+.qv{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:18px;
+  background:rgba(16,13,8,.62);backdrop-filter:blur(5px);
+  opacity:0;pointer-events:none;visibility:hidden;transition:opacity .3s,visibility 0s .3s}
+.qv.open{opacity:1;pointer-events:auto;visibility:visible;transition:opacity .3s,visibility 0s}
+.qv[hidden]{display:none}
+.qv-card{position:relative;width:min(920px,100%);max-height:calc(100dvh - 36px);overflow:auto;
+  background:var(--surface);color:var(--ink);display:grid;grid-template-columns:1.05fr .95fr;
+  transform:translateY(22px) scale(.98);transition:transform .38s cubic-bezier(.22,.9,.3,1.08);
+  box-shadow:var(--shadow)}
+.qv.open .qv-card{transform:none}
+.qv-media{position:relative;overflow:hidden;background:var(--stage);min-height:520px;
+  touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.qv-media.dragging{cursor:grabbing}
+.qv-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  -webkit-user-drag:none;pointer-events:none;will-change:transform}
+.qv-zoom{position:absolute;z-index:4;right:14px;bottom:14px;display:flex;gap:6px}
+.qv-zoom button{width:42px;height:42px;border-radius:50%;background:rgba(251,248,242,.94);
+  color:#16130f;font-size:17px;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.qv-zoom button:hover{background:#fff;transform:scale(1.07)}
+.qv-hint{position:absolute;z-index:4;left:14px;bottom:16px;background:rgba(22,17,12,.7);color:#f2e8d5;
+  font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  padding:8px 12px;border-radius:999px;pointer-events:none}
+.qv-wish{position:absolute;z-index:4;top:14px;left:14px;width:44px;height:44px;border-radius:50%;
+  background:rgba(251,248,242,.94);color:#8a6d4f;font-size:19px;display:grid;place-items:center;
+  box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.qv-wish.on{background:var(--gold);color:#fff}
+.qv-body{padding:34px 32px 30px;display:flex;flex-direction:column}
+.qv-body .kicker{margin-bottom:8px}
+.qv-body h3{font-size:34px;margin:0 0 6px;line-height:1.12;text-transform:none;letter-spacing:.02em;font-weight:500}
+.qv-price{font-size:23px;font-weight:700;color:var(--gold);margin:0 0 12px}
+.qv-desc{color:var(--muted);margin:0 0 22px}
+.qv-label{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.qv-sizes{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:24px}
+.qv-sizes .size{min-width:48px;height:44px}
+.qv-add{width:100%;background:var(--ink);color:var(--bg);padding:17px;
+  font-size:12.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;margin-top:auto}
+.qv-add:hover{background:var(--teal);color:#fff}
+.qv-note{text-align:center;color:var(--muted);font-size:13px;margin:12px 0 0}
+.qv-close{position:absolute;z-index:5;top:12px;right:12px;width:44px;height:44px;border-radius:50%;
+  background:rgba(251,248,242,.94);color:#16130f;font-size:16px;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+@media (max-width:680px){
+  .qv{padding:0;place-items:end center}
+  .qv-card{grid-template-columns:1fr;max-height:94dvh;transform:translateY(40px)}
+  .qv-media{min-height:0;height:44dvh}
+  .qv-body{padding:22px 20px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .qv-body h3{font-size:27px}
+  .qv-add{margin-top:6px}
+}
+
+/* wishlist drawer */
+.wish-drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,92vw);z-index:65;
+  background:var(--surface);color:var(--ink);transform:translateX(105%);visibility:hidden;
+  transition:transform .42s cubic-bezier(.22,.8,.24,1),visibility 0s .42s;
+  display:flex;flex-direction:column;padding:26px;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px),26px)}
+.wish-drawer.open{transform:none;visibility:visible;transition:transform .42s cubic-bezier(.22,.8,.24,1),visibility 0s}
+.wish-drawer[hidden]{display:none}
+.wish-items{flex:1;overflow:auto;margin-top:8px}
+.wish-item{display:flex;gap:13px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.wish-item img{width:54px;height:68px;object-fit:cover;flex:none;background:var(--stage)}
+.wish-item .wi-info{flex:1;min-width:0}
+.wish-item strong{display:block;font-weight:600;line-height:1.3}
+.wish-item .wi-price{color:var(--gold);font-weight:700}
+.wish-item .wi-actions{display:flex;flex-direction:column;gap:2px;align-items:flex-end}
+.wish-add{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  border:1px solid var(--ink);padding:8px 12px}
+.wish-add:hover{background:var(--ink);color:var(--bg)}
+
+/* fitting room swipe */
+.try-stage .frame{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.try-stage .frame.dragging{cursor:grabbing}
+.try-stage .frame img{-webkit-user-drag:none;pointer-events:none}
+.layer.enter-r{animation:layer-r .5s cubic-bezier(.22,.9,.3,1)}
+.layer.enter-l{animation:layer-l .5s cubic-bezier(.22,.9,.3,1)}
+@keyframes layer-r{from{transform:translateX(46px);opacity:.25}to{transform:none;opacity:1}}
+@keyframes layer-l{from{transform:translateX(-46px);opacity:.25}to{transform:none;opacity:1}}
+.try-stage.shuffling .frame{animation:shuffle-wiggle .55s ease}
+.try-stage.shuffling .layer.on{filter:blur(2px) saturate(1.15)}
+.try-stage.settle .frame{animation:settle-pop .5s cubic-bezier(.22,.9,.3,1.25)}
+@keyframes shuffle-wiggle{0%{transform:scale(1)}30%{transform:scale(.982) rotate(-.5deg)}65%{transform:scale(.99) rotate(.5deg)}100%{transform:scale(1)}}
+@keyframes settle-pop{0%{transform:scale(.975)}55%{transform:scale(1.012)}100%{transform:scale(1)}}
+.swipe-btn{position:absolute;z-index:6;width:40px;height:40px;border-radius:50%;
+  background:rgba(251,248,242,.88);color:#16130f;font-size:17px;display:grid;place-items:center;
+  box-shadow:0 4px 14px rgba(0,0,0,.2);transition:transform .2s,background .2s}
+.swipe-btn:hover{background:#fff;transform:scale(1.1)}
+.swipe-btn:active{transform:scale(.92)}
+.swipe-btn[data-swipe="top-prev"]{left:10px;top:24%}
+.swipe-btn[data-swipe="top-next"]{right:10px;top:24%}
+.swipe-btn[data-swipe="bottom-prev"]{left:10px;top:72%}
+.swipe-btn[data-swipe="bottom-next"]{right:10px;top:72%}
+.swipe-tag{position:absolute;z-index:5;left:50%;transform:translateX(-50%);
+  background:rgba(22,17,12,.62);color:#f2e8d5;font-size:9.5px;font-weight:600;
+  letter-spacing:.24em;text-transform:uppercase;padding:6px 11px;border-radius:999px;
+  pointer-events:none;white-space:nowrap}
+.swipe-tag.top{top:12px}
+.swipe-tag.bottom{bottom:12px}
+.thumb .thumb-img,.model-thumb .thumb-img{transition:border-color .25s,transform .25s}
+.thumb:hover .thumb-img,.model-thumb:hover .thumb-img{transform:translateY(-3px)}
+.thumb.sel .thumb-img,.model-thumb.sel .thumb-img{animation:size-pop .35s ease}
+.shuffle-btn{transition:transform .15s,background .25s,color .25s}
+.shuffle-btn:active{transform:scale(.95)}
+.shuffle-btn:disabled{opacity:.55;cursor:wait}
+
+/* size finder */
+.size-finder{border:1px solid var(--line);background:var(--surface);padding:clamp(22px,3.4vw,38px);
+  margin:0 0 44px;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+.size-finder h3{font-size:27px;margin:6px 0 8px;line-height:1.2}
+.size-finder .sf-lede{color:var(--muted);margin:0 0 22px;max-width:480px}
+.sf-row{margin-bottom:20px}
+.sf-row label{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
+  font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.sf-row output{font-size:21px;font-weight:600;letter-spacing:.02em;color:var(--ink);text-transform:none}
+.sf-row output small{color:var(--gold);font-size:13px;font-weight:700}
+input[type="range"].sf-range{-webkit-appearance:none;appearance:none;width:100%;height:34px;background:transparent;cursor:pointer}
+.sf-range::-webkit-slider-runnable-track{height:2px;background:linear-gradient(to right,var(--gold) var(--fill,50%),var(--line) var(--fill,50%))}
+.sf-range::-webkit-slider-thumb{-webkit-appearance:none;width:27px;height:27px;border-radius:50%;
+  background:var(--surface);border:2px solid var(--gold);margin-top:-12.5px;
+  box-shadow:0 4px 12px rgba(60,44,18,.25);transition:transform .15s}
+.sf-range:active::-webkit-slider-thumb{transform:scale(1.22);background:var(--gold)}
+.sf-range::-moz-range-track{height:2px;background:var(--line)}
+.sf-range::-moz-range-progress{height:2px;background:var(--gold)}
+.sf-range::-moz-range-thumb{width:23px;height:23px;border-radius:50%;background:var(--surface);
+  border:2px solid var(--gold);box-shadow:0 4px 12px rgba(60,44,18,.25)}
+.sf-fit{display:flex;gap:7px;flex-wrap:wrap}
+.sf-fit button{border:1px solid var(--line);padding:11px 18px;font-size:11.5px;font-weight:700;
+  letter-spacing:.16em;text-transform:uppercase;transition:transform .15s}
+.sf-fit button:active{transform:scale(.94)}
+.sf-fit button.sel{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sf-result{text-align:center;border-left:1px solid var(--line);padding-left:clamp(20px,3.4vw,48px)}
+.sf-result .sf-label{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0}
+.sf-size{font-size:clamp(84px,10vw,128px);font-weight:300;line-height:1.05;margin:4px 0 0}
+.sf-size.pop{animation:size-pop .4s ease}
+.sf-length{font-size:18px;margin:2px 0 8px}
+.sf-length b{color:var(--gold)}
+.sf-why{color:var(--muted);font-size:14.5px;margin:0 auto 20px;max-width:340px}
+.sf-apply{background:var(--ink);color:var(--bg);padding:15px 26px;font-size:11.5px;font-weight:700;
+  letter-spacing:.2em;text-transform:uppercase;transition:transform .15s,background .25s}
+.sf-apply:hover{background:var(--teal);color:#fff}
+.sf-apply:active{transform:scale(.96)}
+@media (max-width:860px){
+  .size-finder{grid-template-columns:1fr}
+  .sf-result{border-left:none;border-top:1px solid var(--line);padding:22px 0 0}
+}
+
+/* scroll reveal: scroll-driven, so content is never hidden from anyone
+   whose browser cannot run it; the fade floor keeps controls reachable */
+@supports (animation-timeline:view()){
+  .reveal{animation:reveal-up linear both;animation-timeline:view();
+    animation-range:entry 0% entry 45%}
+  .reveal.from-left{animation-name:reveal-left}
+  .reveal.from-right{animation-name:reveal-right}
+  @keyframes reveal-up{from{opacity:.28;transform:translateY(30px)}to{opacity:1;transform:none}}
+  @keyframes reveal-left{from{opacity:.28;transform:translateX(-30px)}to{opacity:1;transform:none}}
+  @keyframes reveal-right{from{opacity:.28;transform:translateX(30px)}to{opacity:1;transform:none}}
+  @media (max-width:860px){
+    .reveal.from-left,.reveal.from-right{animation-name:reveal-up}
+  }
+}
+
+@media (max-width:680px){
+  .header-actions{grid-area:bag}
+  .wish-head{padding:8px 5px;font-size:17px}
+  .swipe-btn{width:38px;height:38px}
+}
+@media (prefers-reduced-motion:reduce){
+  .drag-hint .hint-arrows,.wish-btn.pop,.size.sel,.bag-count.bump,
+  .layer.enter-r,.layer.enter-l,.try-stage.shuffling .frame,.try-stage.settle .frame,
+  .sf-size.pop,.thumb.sel .thumb-img,.model-thumb.sel .thumb-img{animation:none}
+  .pin-pop,.qv,.qv-card,.wish-drawer,.drag-cursor,.toast{transition:none}
+  .reveal{animation:none}
+  .hero-media figure,.hero-copy{transform:none!important}
+}
+
+/* real collection: fourteen pieces, women only */
+.pair-label{margin:16px 0 0;font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.lookbook-grid{grid-template-columns:repeat(7,1fr)}
+.lb-price{display:block;margin-top:2px;font-size:13px;font-weight:700;color:var(--gold)}
+.model-grid{grid-template-columns:repeat(6,1fr)}
+.garment-layer{clip-path:none}
+.try-stage .frame::after{display:none}
+.swipe-btn[data-swipe="garment-prev"]{left:10px;top:24%}
+.swipe-btn[data-swipe="garment-next"]{right:10px;top:24%}
+.swipe-btn[data-swipe="model-prev"]{left:10px;top:72%}
+.swipe-btn[data-swipe="model-next"]{right:10px;top:72%}
+.detail-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+.detail-strip figure{margin:0}
+.detail-strip img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--stage)}
+.detail-strip figcaption{margin-top:9px;font-size:10.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+@media (max-width:1100px){.lookbook-grid{grid-template-columns:repeat(4,1fr)}.try-stage{position:static}}
+@media (max-width:680px){
+  .lookbook-grid{grid-template-columns:repeat(2,1fr)}
+  .model-grid{grid-template-columns:repeat(3,1fr)}
+  .detail-strip{grid-template-columns:1fr;gap:22px}
+  .detail-strip img{aspect-ratio:4/3}
+}
+
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="topbar">
+  <span class="ship"><u>Free worldwide shipping</u> over $350 · Free size exchanges</span>
+  <label><span class="cur-label">Currency</span>
+    <select id="currency" aria-label="Display currency">
+      <option value="USD" selected>USD $</option>
+      <option value="AED">AED</option>
+      <option value="SAR">SAR</option>
+      <option value="QAR">QAR</option>
+    </select>
+  </label>
+</div>
+
+<header>
+  <div class="brand">hanara<small>Store</small></div>
+  <nav aria-label="Main">
+    <a href="#runway">New Arrivals</a>
+    <a href="#looks">Clothing</a>
+    <a href="#tryon">Fitting Room</a>
+    <a href="#journal">Journal</a>
+    <a href="#lookbook">Lookbook</a>
+  </nav>
+  <div class="header-actions"><button class="wish-head" id="openWish" aria-label="Open wishlist">♡<span class="wish-count" id="wishCount" hidden>0</span></button><button class="bag-btn" id="openBag" aria-label="Open shopping bag">Bag<span class="bag-count" id="bagCount">0</span></button></div>
+</header>
+
+<div class="sample-note"><strong>Preview</strong> &nbsp;The garments are Hanara Store’s real pieces; the model imagery is illustrative until our own model photography arrives. Prices are sample prices, and checkout opens at launch.</div>
+
+<main>
+<section class="hero">
+  <div class="hero-media" id="heroMedia">
+    <figure>
+      <img src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery against plaster arches" width="900" height="1350" fetchpriority="high">
+    </figure>
+    <figure>
+      <img src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery against plaster arches" width="900" height="1350" fetchpriority="high">
+    </figure>
+    <div class="hero-copy">
+      <p class="kicker">Hanara Store · AW26 Collection</p>
+      <h1>New Arrivals</h1>
+      <div class="hero-cta">
+        <a class="btn-black" href="#runway">Shop New In</a>
+        <a class="btn-line" href="#tryon">The Fitting Room</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="statement">
+  <h2>Size &amp; length options,<br>to fit your silhouette</h2>
+  <p>We don’t believe one length fits everyone. Choose your size <b>and</b> your length on every abaya and gown — and if the fit isn’t right, <b>exchanges are free</b>.</p>
+</section>
+
+<div class="trust" aria-label="Store promises">
+  <span><b>Size &amp; length</b> options</span>
+  <span><b>Free</b> exchanges</span>
+  <span>Hand-finished details</span>
+  <span>Free sleeve &amp; length adjustments</span>
+  <span>Made in limited runs</span>
+</div>
+
+
+<section class="video-band" id="film">
+  <p class="kicker">The Film · AW26</p>
+  <h2>Hanara in <em>motion</em></h2>
+  <p class="lede">The collection in motion — abayas and gowns worn as they are meant to be worn, against plaster and arch.</p>
+  <figure class="film-frame" id="filmFrame">
+    <!-- Editorial slideshow for now; swap these slides for the real Hanara film when it arrives. -->
+    <img class="film-slide" style="--i:0;transform-origin:50% 24%" src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery against plaster arches" width="900" height="1350">
+    <img class="film-slide out" style="--i:1;transform-origin:50% 25%" src="assets/img-4717758983.jpg" alt="Woman in a black hijab wearing an olive abaya with black lace panels over a black dress against plaster arches" width="900" height="1350">
+    <img class="film-slide" style="--i:2;transform-origin:50% 26%" src="assets/img-4666eae895.jpg" alt="Woman in a taupe hijab wearing a cream satin floral abaya with tassel cuffs against plaster arches" width="900" height="1350">
+    <img class="film-slide out" style="--i:3;transform-origin:50% 27%" src="assets/img-7845c64e35.jpg" alt="Woman in a deep teal hijab wearing a black abaya with gold braid trim against plaster arches" width="900" height="1350">
+    <img class="film-slide" style="--i:4;transform-origin:50% 28%" src="assets/img-4df0fec676.jpg" alt="Woman in a warm brown hijab wearing a cream and brown paisley abaya against plaster arches" width="900" height="1350">
+    <img class="film-slide out" style="--i:5;transform-origin:50% 29%" src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery against plaster arches" width="900" height="1350">
+    <figcaption class="film-caption">AW26 · The Desert Light Collection</figcaption>
+    <button class="film-toggle" id="filmToggle" type="button" aria-label="Pause slideshow" aria-pressed="false">❚❚</button>
+  </figure>
+</section>
+
+<section class="runway" id="runway">
+  <div class="runway-head">
+    <div>
+      <p class="kicker">New Arrivals · Six runway looks</p>
+      <h2>The <em>Runway</em></h2>
+    </div>
+    <p>Drag or swipe to turn the runway. Tap the pin on the model for a quick look at the piece, choose a size, or take the complete set and save 10%.</p>
+  </div>
+  <div class="runway-grid" id="looks">
+    <div class="stage-wrap">
+      <div class="stage" id="stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Runway of six looks. Drag, swipe, or use arrow keys to rotate.">
+        <div class="ring" id="ring">
+        <article class="card" data-look="1" style="--i:0">
+          <img src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery" width="900" height="1350" fetchpriority="high">
+          <button class="pin" style="left:50%;top:40%" data-pin="1" aria-label="View Blush Sequin Gown">1</button>
+          <div class="card-caption"><span>Look 01</span><strong>Blush Sequin</strong></div>
+        </article>
+        <article class="card" data-look="2" style="--i:1">
+          <img src="assets/img-4717758983.jpg" alt="Woman in a black hijab wearing an olive abaya with black lace panels over a black dress" width="900" height="1350">
+          <button class="pin" style="left:50%;top:40%" data-pin="1" aria-label="View Olive Lace Abaya">1</button>
+          <div class="card-caption"><span>Look 02</span><strong>Olive Lace</strong></div>
+        </article>
+        <article class="card" data-look="3" style="--i:2">
+          <img src="assets/img-4666eae895.jpg" alt="Woman in a taupe hijab wearing a cream satin floral abaya with tassel cuffs" width="900" height="1350">
+          <button class="pin" style="left:50%;top:40%" data-pin="1" aria-label="View Cream Floral Satin Abaya">1</button>
+          <div class="card-caption"><span>Look 03</span><strong>Cream Floral</strong></div>
+        </article>
+        <article class="card" data-look="4" style="--i:3">
+          <img src="assets/img-7845c64e35.jpg" alt="Woman in a deep teal hijab wearing a black abaya with gold braid trim" width="900" height="1350">
+          <button class="pin" style="left:50%;top:40%" data-pin="1" aria-label="View Black Gold-Trim Abaya">1</button>
+          <div class="card-caption"><span>Look 04</span><strong>Black &amp; Gold</strong></div>
+        </article>
+        <article class="card" data-look="5" style="--i:4">
+          <img src="assets/img-4df0fec676.jpg" alt="Woman in a warm brown hijab wearing a cream and brown paisley abaya" width="900" height="1350">
+          <button class="pin" style="left:50%;top:40%" data-pin="1" aria-label="View Desert Paisley Abaya">1</button>
+          <div class="card-caption"><span>Look 05</span><strong>Desert Paisley</strong></div>
+        </article>
+        <article class="card" data-look="6" style="--i:5">
+          <img src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery" width="900" height="1350">
+          <button class="pin" style="left:50%;top:40%" data-pin="1" aria-label="View Champagne Embroidered Gown">1</button>
+          <div class="card-caption"><span>Look 06</span><strong>Champagne Light</strong></div>
+        </article>
+        </div>
+        <div class="drag-hint" id="dragHint" aria-hidden="true"><span class="hint-arrows">← →</span> Drag to rotate · tap a pin</div>
+      </div>
+      <div class="drag-cursor" id="dragCursor" aria-hidden="true">Drag</div>
+      <div class="pin-pop" id="pinPop" role="dialog" aria-label="Product quick add" hidden>
+        <button class="pop-close" id="popClose" aria-label="Close product preview">✕</button>
+        <div class="pop-top">
+          <img id="popImg" src="assets/img-5ebc9193c9.jpg" alt="" width="480" height="600">
+          <div>
+            <h4 id="popName"></h4>
+            <div class="pop-price" id="popPrice"></div>
+          </div>
+        </div>
+        <p class="pop-desc" id="popDesc"></p>
+        <div class="pop-sizes" id="popSizes" role="group" aria-label="Choose a size"></div>
+        <div class="pop-actions">
+          <button class="pop-add" id="popAdd">Add to bag</button>
+          <button class="pop-view" id="popView">View</button>
+          <button class="wish-btn" id="popWish" data-wish-for="" aria-label="Save to wishlist" aria-pressed="false">♡</button>
+        </div>
+      </div>
+      <div class="controls">
+        <button class="arrow" id="prevBtn" aria-label="Previous look">←</button>
+        <button class="arrow" id="nextBtn" aria-label="Next look">→</button>
+        <button class="pause-btn" id="pauseBtn" aria-pressed="false">Pause</button>
+        <div class="ticks"><button class="tick" data-tick="1" aria-label="Go to look 1">01<span class="tick-bar"><i></i></span></button><button class="tick" data-tick="2" aria-label="Go to look 2">02<span class="tick-bar"><i></i></span></button><button class="tick" data-tick="3" aria-label="Go to look 3">03<span class="tick-bar"><i></i></span></button><button class="tick" data-tick="4" aria-label="Go to look 4">04<span class="tick-bar"><i></i></span></button><button class="tick" data-tick="5" aria-label="Go to look 5">05<span class="tick-bar"><i></i></span></button><button class="tick" data-tick="6" aria-label="Go to look 6">06<span class="tick-bar"><i></i></span></button></div>
+      </div>
+    </div>
+    <aside class="panel" aria-label="Products in the current look">
+      <section class="look-panel" data-panel="1" aria-label="Blush Sequin">
+        <p class="look-kicker">Look 01 of 06</p>
+        <h3>Blush Sequin</h3>
+        <p class="look-sub">Blush pink, lit with silver sequins.</p>
+        <ul class="modest"><li>Floor-length</li><li>Wide sleeves</li><li>Sequin embroidery</li></ul>
+        <div class="products">
+          <div class="product" data-product="1" data-name="Blush Sequin Gown" data-price="420">
+            <figure class="p-thumb">
+              <img src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery" width="900" height="1350" loading="lazy">
+              <span class="p-num">1</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Blush Sequin Gown</h4><span class="p-price">$420</span></div>
+              <p>Dusty blush gown with silver sequin branching embroidery gathering into paisley at the hem</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Blush Sequin Gown"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <p class="pair-label">Pairs with</p>
+          <div class="product" data-product="2" data-name="Grey Floral Abaya" data-price="320">
+            <figure class="p-thumb">
+              <img src="assets/img-58e7edadb2.jpg" alt="Woman in an ivory hijab wearing a light grey floral abaya with dark trim" width="900" height="1350" loading="lazy">
+              <span class="p-num">2</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Grey Floral Abaya</h4><span class="p-price">$320</span></div>
+              <p>Light grey abaya with muted pastel florals, a dark front band and wide dark cuffs</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Grey Floral Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="product" data-product="3" data-name="Mint Organza Embroidered Gown" data-price="440">
+            <figure class="p-thumb">
+              <img src="assets/img-5ecd4fd012.jpg" alt="Woman in a taupe hijab wearing a blush organza gown with mint floral embroidery" width="900" height="1350" loading="lazy">
+              <span class="p-num">3</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Mint Organza Embroidered Gown</h4><span class="p-price">$440</span></div>
+              <p>Blush organza gown with mint floral embroidery and a beaded empire waist, fully lined</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Mint Organza Embroidered Gown"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bundle">
+          <div class="bundle-price">
+            <span>Complete set · save 10% vs pieces</span>
+            <p><s>$1180</s> <strong>$1062.00</strong></p>
+          </div>
+          <button class="bundle-btn" data-bundle data-name="Blush Sequin — Complete Set" data-price="1062.0">Add set to bag</button>
+        </div>
+          <p class="panel-note">Free worldwide shipping over $350 · free size exchanges</p>
+      </section>
+      <section class="look-panel" data-panel="2" aria-label="Olive Lace">
+        <p class="look-kicker">Look 02 of 06</p>
+        <h3>Olive Lace</h3>
+        <p class="look-sub">Olive crepe framed in black lace.</p>
+        <ul class="modest"><li>Open abaya</li><li>Long sleeves</li><li>Lace panels</li></ul>
+        <div class="products">
+          <div class="product" data-product="1" data-name="Olive Lace Abaya" data-price="340">
+            <figure class="p-thumb">
+              <img src="assets/img-4717758983.jpg" alt="Woman in a black hijab wearing an olive abaya with black lace panels over a black dress" width="900" height="1350" loading="lazy">
+              <span class="p-num">1</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Olive Lace Abaya</h4><span class="p-price">$340</span></div>
+              <p>Olive open abaya with black floral lace panels and wide sleeves, worn over black</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Olive Lace Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <p class="pair-label">Pairs with</p>
+          <div class="product" data-product="2" data-name="Rose Silver-Sleeve Abaya" data-price="300">
+            <figure class="p-thumb">
+              <img src="assets/img-b0e70b1394.jpg" alt="Woman in a champagne hijab wearing a dusty rose abaya with silver sleeve embroidery" width="900" height="1350" loading="lazy">
+              <span class="p-num">2</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Rose Silver-Sleeve Abaya</h4><span class="p-price">$300</span></div>
+              <p>Plain dusty rose abaya with silver loop-and-diamond embroidery on the sleeves</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Rose Silver-Sleeve Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="product" data-product="3" data-name="Teal Rust-Stripe Abaya" data-price="310">
+            <figure class="p-thumb">
+              <img src="assets/img-45b11aa3ba.jpg" alt="Woman in a deep teal hijab wearing a teal abaya with rust-orange stripes" width="900" height="1350" loading="lazy">
+              <span class="p-num">3</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Teal Rust-Stripe Abaya</h4><span class="p-price">$310</span></div>
+              <p>Deep teal open abaya with a black band and rust-orange stripes at the cuffs and hem</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Teal Rust-Stripe Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bundle">
+          <div class="bundle-price">
+            <span>Complete set · save 10% vs pieces</span>
+            <p><s>$950</s> <strong>$855.00</strong></p>
+          </div>
+          <button class="bundle-btn" data-bundle data-name="Olive Lace — Complete Set" data-price="855.0">Add set to bag</button>
+        </div>
+          <p class="panel-note">Free worldwide shipping over $350 · free size exchanges</p>
+      </section>
+      <section class="look-panel" data-panel="3" aria-label="Cream Floral">
+        <p class="look-kicker">Look 03 of 06</p>
+        <h3>Cream Floral</h3>
+        <p class="look-sub">Satin blossoms with a tassel at each cuff.</p>
+        <ul class="modest"><li>Satin sheen</li><li>Balloon sleeves</li><li>Tassel cuffs</li></ul>
+        <div class="products">
+          <div class="product" data-product="1" data-name="Cream Floral Satin Abaya" data-price="360">
+            <figure class="p-thumb">
+              <img src="assets/img-4666eae895.jpg" alt="Woman in a taupe hijab wearing a cream satin floral abaya with tassel cuffs" width="900" height="1350" loading="lazy">
+              <span class="p-num">1</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Cream Floral Satin Abaya</h4><span class="p-price">$360</span></div>
+              <p>Cream satin abaya with pink blossoms and teal leaves, balloon sleeves with pink tassels</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Cream Floral Satin Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <p class="pair-label">Pairs with</p>
+          <div class="product" data-product="2" data-name="Powder Blue Sequin Abaya" data-price="330">
+            <figure class="p-thumb">
+              <img src="assets/img-521f035357.jpg" alt="Woman in a taupe hijab wearing a powder blue abaya with mint sequin trim" width="900" height="1350" loading="lazy">
+              <span class="p-num">2</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Powder Blue Sequin Abaya</h4><span class="p-price">$330</span></div>
+              <p>Powder blue abaya with mint sequinned trim down the front, cuffs and hem</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Powder Blue Sequin Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="product" data-product="3" data-name="Dusty Pink Satin Lace Abaya" data-price="350">
+            <figure class="p-thumb">
+              <img src="assets/img-aede0fad40.jpg" alt="Woman in an ivory hijab wearing a dusty pink satin abaya with lace panels" width="900" height="1350" loading="lazy">
+              <span class="p-num">3</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Dusty Pink Satin Lace Abaya</h4><span class="p-price">$350</span></div>
+              <p>Dusty pink satin abaya with lace front panels edged in silver sequins</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Dusty Pink Satin Lace Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bundle">
+          <div class="bundle-price">
+            <span>Complete set · save 10% vs pieces</span>
+            <p><s>$1040</s> <strong>$936.00</strong></p>
+          </div>
+          <button class="bundle-btn" data-bundle data-name="Cream Floral — Complete Set" data-price="936.0">Add set to bag</button>
+        </div>
+          <p class="panel-note">Free worldwide shipping over $350 · free size exchanges</p>
+      </section>
+      <section class="look-panel" data-panel="4" aria-label="Black &amp; Gold">
+        <p class="look-kicker">Look 04 of 06</p>
+        <h3>Black &amp; Gold</h3>
+        <p class="look-sub">Black, traced with a line of gold.</p>
+        <ul class="modest"><li>Gold braid</li><li>Wide sleeves</li><li>Full-length</li></ul>
+        <div class="products">
+          <div class="product" data-product="1" data-name="Black Gold-Trim Abaya" data-price="380">
+            <figure class="p-thumb">
+              <img src="assets/img-7845c64e35.jpg" alt="Woman in a deep teal hijab wearing a black abaya with gold braid trim" width="900" height="1350" loading="lazy">
+              <span class="p-num">1</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Black Gold-Trim Abaya</h4><span class="p-price">$380</span></div>
+              <p>Black abaya with fine gold braid down the front and wide bell sleeves</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Black Gold-Trim Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <p class="pair-label">Pairs with</p>
+          <div class="product" data-product="2" data-name="Black Gold-Button Shirt Dress" data-price="290">
+            <figure class="p-thumb">
+              <img src="assets/img-cf65e14614.jpg" alt="Woman in a black hijab wearing a black shirt dress with gold buttons" width="900" height="1350" loading="lazy">
+              <span class="p-num">2</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Black Gold-Button Shirt Dress</h4><span class="p-price">$290</span></div>
+              <p>Black shirt dress with a collar, chest pockets and gold buttons to the hem</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Black Gold-Button Shirt Dress"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="product" data-product="3" data-name="Black &amp; Teal Two-Tone Abaya" data-price="320">
+            <figure class="p-thumb">
+              <img src="assets/img-e161ee0a7e.jpg" alt="Woman in a warm brown hijab wearing a black and teal two-tone abaya" width="900" height="1350" loading="lazy">
+              <span class="p-num">3</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Black &amp; Teal Two-Tone Abaya</h4><span class="p-price">$320</span></div>
+              <p>Two-tone abaya with a black bodice and sleeves over a deep teal skirt</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Black &amp; Teal Two-Tone Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bundle">
+          <div class="bundle-price">
+            <span>Complete set · save 10% vs pieces</span>
+            <p><s>$990</s> <strong>$891.00</strong></p>
+          </div>
+          <button class="bundle-btn" data-bundle data-name="Black &amp; Gold — Complete Set" data-price="891.0">Add set to bag</button>
+        </div>
+          <p class="panel-note">Free worldwide shipping over $350 · free size exchanges</p>
+      </section>
+      <section class="look-panel" data-panel="5" aria-label="Desert Paisley">
+        <p class="look-kicker">Look 05 of 06</p>
+        <h3>Desert Paisley</h3>
+        <p class="look-sub">Earth-toned paisley, cut generously.</p>
+        <ul class="modest"><li>Paisley print</li><li>Wide sleeves</li><li>Open abaya</li></ul>
+        <div class="products">
+          <div class="product" data-product="1" data-name="Desert Paisley Abaya" data-price="330">
+            <figure class="p-thumb">
+              <img src="assets/img-4df0fec676.jpg" alt="Woman in a warm brown hijab wearing a cream and brown paisley abaya" width="900" height="1350" loading="lazy">
+              <span class="p-num">1</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Desert Paisley Abaya</h4><span class="p-price">$330</span></div>
+              <p>Cream paisley abaya with a dark-brown front band and wide brown cuffs</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Desert Paisley Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <p class="pair-label">Pairs with</p>
+          <div class="product" data-product="2" data-name="Dusty Pink Satin Lace Abaya" data-price="350">
+            <figure class="p-thumb">
+              <img src="assets/img-aede0fad40.jpg" alt="Woman in an ivory hijab wearing a dusty pink satin abaya with lace panels" width="900" height="1350" loading="lazy">
+              <span class="p-num">2</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Dusty Pink Satin Lace Abaya</h4><span class="p-price">$350</span></div>
+              <p>Dusty pink satin abaya with lace front panels edged in silver sequins</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Dusty Pink Satin Lace Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="product" data-product="3" data-name="Rose Silver-Sleeve Abaya" data-price="300">
+            <figure class="p-thumb">
+              <img src="assets/img-b0e70b1394.jpg" alt="Woman in a champagne hijab wearing a dusty rose abaya with silver sleeve embroidery" width="900" height="1350" loading="lazy">
+              <span class="p-num">3</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Rose Silver-Sleeve Abaya</h4><span class="p-price">$300</span></div>
+              <p>Plain dusty rose abaya with silver loop-and-diamond embroidery on the sleeves</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Rose Silver-Sleeve Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bundle">
+          <div class="bundle-price">
+            <span>Complete set · save 10% vs pieces</span>
+            <p><s>$980</s> <strong>$882.00</strong></p>
+          </div>
+          <button class="bundle-btn" data-bundle data-name="Desert Paisley — Complete Set" data-price="882.0">Add set to bag</button>
+        </div>
+          <p class="panel-note">Free worldwide shipping over $350 · free size exchanges</p>
+      </section>
+      <section class="look-panel" data-panel="6" aria-label="Champagne Light">
+        <p class="look-kicker">Look 06 of 06</p>
+        <h3>Champagne Light</h3>
+        <p class="look-sub">Champagne satin under silver vines.</p>
+        <ul class="modest"><li>Satin</li><li>Floral embroidery</li><li>Full-length</li></ul>
+        <div class="products">
+          <div class="product" data-product="1" data-name="Champagne Embroidered Gown" data-price="460">
+            <figure class="p-thumb">
+              <img src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery" width="900" height="1350" loading="lazy">
+              <span class="p-num">1</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Champagne Embroidered Gown</h4><span class="p-price">$460</span></div>
+              <p>Champagne satin gown with silver-grey floral vine embroidery and gathered cuffs</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Champagne Embroidered Gown"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <p class="pair-label">Pairs with</p>
+          <div class="product" data-product="2" data-name="Mint Organza Embroidered Gown" data-price="440">
+            <figure class="p-thumb">
+              <img src="assets/img-5ecd4fd012.jpg" alt="Woman in a taupe hijab wearing a blush organza gown with mint floral embroidery" width="900" height="1350" loading="lazy">
+              <span class="p-num">2</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Mint Organza Embroidered Gown</h4><span class="p-price">$440</span></div>
+              <p>Blush organza gown with mint floral embroidery and a beaded empire waist, fully lined</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Mint Organza Embroidered Gown"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+          <div class="product" data-product="3" data-name="Powder Blue Sequin Abaya" data-price="330">
+            <figure class="p-thumb">
+              <img src="assets/img-521f035357.jpg" alt="Woman in a taupe hijab wearing a powder blue abaya with mint sequin trim" width="900" height="1350" loading="lazy">
+              <span class="p-num">3</span>
+            </figure>
+            <div class="p-info">
+              <div class="p-head"><h4>Powder Blue Sequin Abaya</h4><span class="p-price">$330</span></div>
+              <p>Powder blue abaya with mint sequinned trim down the front, cuffs and hem</p>
+              <div class="p-row">
+                <div class="sizes" role="group" aria-label="Size for Powder Blue Sequin Abaya"><button class="size" data-size="S">S</button><button class="size sel" data-size="M">M</button><button class="size" data-size="L">L</button><button class="size" data-size="XL">XL</button></div>
+                <button class="add-btn" data-add>Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bundle">
+          <div class="bundle-price">
+            <span>Complete set · save 10% vs pieces</span>
+            <p><s>$1230</s> <strong>$1107.00</strong></p>
+          </div>
+          <button class="bundle-btn" data-bundle data-name="Champagne Light — Complete Set" data-price="1107.0">Add set to bag</button>
+        </div>
+          <p class="panel-note">Free worldwide shipping over $350 · free size exchanges</p>
+      </section>
+    </aside>
+  </div>
+</section>
+
+
+<section class="section" id="lookbook">
+  <p class="kicker">Lookbook · AW26</p>
+  <h2>Fourteen pieces, <em>one wardrobe</em></h2>
+  <p class="lede">Every piece in the collection. Tap a runway look to see it piece by piece, or any other piece to try it in the Fitting Room.</p>
+  <div class="lookbook-grid">
+      <button class="lookbook-card" data-goto-look="1" aria-label="See look 1: Blush Sequin on the runway">
+        <span class="lb-img"><img src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 01</span><span class="lb-name">Blush Sequin Gown</span><span class="lb-price">$420</span>
+      </button>
+      <button class="lookbook-card" data-goto-look="2" aria-label="See look 2: Olive Lace on the runway">
+        <span class="lb-img"><img src="assets/img-4717758983.jpg" alt="Woman in a black hijab wearing an olive abaya with black lace panels over a black dress" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 02</span><span class="lb-name">Olive Lace Abaya</span><span class="lb-price">$340</span>
+      </button>
+      <button class="lookbook-card" data-goto-look="3" aria-label="See look 3: Cream Floral on the runway">
+        <span class="lb-img"><img src="assets/img-4666eae895.jpg" alt="Woman in a taupe hijab wearing a cream satin floral abaya with tassel cuffs" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 03</span><span class="lb-name">Cream Floral Satin Abaya</span><span class="lb-price">$360</span>
+      </button>
+      <button class="lookbook-card" data-goto-look="4" aria-label="See look 4: Black &amp; Gold on the runway">
+        <span class="lb-img"><img src="assets/img-7845c64e35.jpg" alt="Woman in a deep teal hijab wearing a black abaya with gold braid trim" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 04</span><span class="lb-name">Black Gold-Trim Abaya</span><span class="lb-price">$380</span>
+      </button>
+      <button class="lookbook-card" data-goto-look="5" aria-label="See look 5: Desert Paisley on the runway">
+        <span class="lb-img"><img src="assets/img-4df0fec676.jpg" alt="Woman in a warm brown hijab wearing a cream and brown paisley abaya" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 05</span><span class="lb-name">Desert Paisley Abaya</span><span class="lb-price">$330</span>
+      </button>
+      <button class="lookbook-card" data-goto-look="6" aria-label="See look 6: Champagne Light on the runway">
+        <span class="lb-img"><img src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 06</span><span class="lb-name">Champagne Embroidered Gown</span><span class="lb-price">$460</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="7" aria-label="Try the Grey Floral Abaya in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-58e7edadb2.jpg" alt="Woman in an ivory hijab wearing a light grey floral abaya with dark trim" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 07</span><span class="lb-name">Grey Floral Abaya</span><span class="lb-price">$320</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="8" aria-label="Try the Rose Silver-Sleeve Abaya in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-b0e70b1394.jpg" alt="Woman in a champagne hijab wearing a dusty rose abaya with silver sleeve embroidery" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 08</span><span class="lb-name">Rose Silver-Sleeve Abaya</span><span class="lb-price">$300</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="9" aria-label="Try the Teal Rust-Stripe Abaya in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-45b11aa3ba.jpg" alt="Woman in a deep teal hijab wearing a teal abaya with rust-orange stripes" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 09</span><span class="lb-name">Teal Rust-Stripe Abaya</span><span class="lb-price">$310</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="10" aria-label="Try the Powder Blue Sequin Abaya in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-521f035357.jpg" alt="Woman in a taupe hijab wearing a powder blue abaya with mint sequin trim" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 10</span><span class="lb-name">Powder Blue Sequin Abaya</span><span class="lb-price">$330</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="11" aria-label="Try the Black Gold-Button Shirt Dress in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-cf65e14614.jpg" alt="Woman in a black hijab wearing a black shirt dress with gold buttons" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 11</span><span class="lb-name">Black Gold-Button Shirt Dress</span><span class="lb-price">$290</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="12" aria-label="Try the Black &amp; Teal Two-Tone Abaya in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-e161ee0a7e.jpg" alt="Woman in a warm brown hijab wearing a black and teal two-tone abaya" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 12</span><span class="lb-name">Black &amp; Teal Two-Tone Abaya</span><span class="lb-price">$320</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="13" aria-label="Try the Dusty Pink Satin Lace Abaya in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-aede0fad40.jpg" alt="Woman in an ivory hijab wearing a dusty pink satin abaya with lace panels" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 13</span><span class="lb-name">Dusty Pink Satin Lace Abaya</span><span class="lb-price">$350</span>
+      </button>
+      <button class="lookbook-card" data-goto-fit="14" aria-label="Try the Mint Organza Embroidered Gown in the Fitting Room">
+        <span class="lb-img"><img src="assets/img-5ecd4fd012.jpg" alt="Woman in a taupe hijab wearing a blush organza gown with mint floral embroidery" width="900" height="1350" loading="lazy"></span>
+        <span class="lb-num">Piece 14</span><span class="lb-name">Mint Organza Embroidered Gown</span><span class="lb-price">$440</span>
+      </button>
+  </div>
+</section>
+
+<section class="tryon" id="tryon">
+  <p class="kicker">Fourteen pieces · Six models</p>
+  <h2>The <em>Fitting Room</em></h2>
+  <p class="lede">Fourteen abayas and gowns, six models. Swipe the top half of the frame to change the garment, the bottom half to change the model — each model keeps her own pieces, so the woman and the garment always match. Or tap Surprise me.</p>
+  <div class="tryon-grid">
+    <div class="try-stage">
+      <div class="frame">
+            <img class="layer garment-layer" data-garment="1" src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="2" src="assets/img-4717758983.jpg" alt="Woman in a black hijab wearing an olive abaya with black lace panels over a black dress" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="3" src="assets/img-4666eae895.jpg" alt="Woman in a taupe hijab wearing a cream satin floral abaya with tassel cuffs" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="4" src="assets/img-7845c64e35.jpg" alt="Woman in a deep teal hijab wearing a black abaya with gold braid trim" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="5" src="assets/img-4df0fec676.jpg" alt="Woman in a warm brown hijab wearing a cream and brown paisley abaya" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="6" src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="7" src="assets/img-58e7edadb2.jpg" alt="Woman in an ivory hijab wearing a light grey floral abaya with dark trim" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="8" src="assets/img-b0e70b1394.jpg" alt="Woman in a champagne hijab wearing a dusty rose abaya with silver sleeve embroidery" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="9" src="assets/img-45b11aa3ba.jpg" alt="Woman in a deep teal hijab wearing a teal abaya with rust-orange stripes" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="10" src="assets/img-521f035357.jpg" alt="Woman in a taupe hijab wearing a powder blue abaya with mint sequin trim" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="11" src="assets/img-cf65e14614.jpg" alt="Woman in a black hijab wearing a black shirt dress with gold buttons" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="12" src="assets/img-e161ee0a7e.jpg" alt="Woman in a warm brown hijab wearing a black and teal two-tone abaya" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="13" src="assets/img-aede0fad40.jpg" alt="Woman in an ivory hijab wearing a dusty pink satin abaya with lace panels" width="900" height="1350">
+            <img class="layer garment-layer" data-garment="14" src="assets/img-5ecd4fd012.jpg" alt="Woman in a taupe hijab wearing a blush organza gown with mint floral embroidery" width="900" height="1350">
+            <span class="swipe-tag top" aria-hidden="true">Swipe garment</span>
+            <span class="swipe-tag bottom" aria-hidden="true">Swipe model</span>
+            <button class="swipe-btn" data-swipe="garment-prev" aria-label="Previous garment">‹</button>
+            <button class="swipe-btn" data-swipe="garment-next" aria-label="Next garment">›</button>
+            <button class="swipe-btn" data-swipe="model-prev" aria-label="Previous model">‹</button>
+            <button class="swipe-btn" data-swipe="model-next" aria-label="Next model">›</button>
+          </div>
+      <div class="try-summary">
+        <p id="tryNames">Blush Sequin Gown · Model 1</p>
+        <p class="total" id="tryTotal">$420</p>
+        <div class="try-actions">
+          <div class="sizes" id="trySizes" role="group" aria-label="Size for fitting-room piece">
+            <button class="size" data-size="S">S</button>
+            <button class="size sel" data-size="M">M</button>
+            <button class="size" data-size="L">L</button>
+            <button class="size" data-size="XL">XL</button>
+          </div>
+          <button class="shuffle-btn" id="shuffleBtn">Surprise me</button>
+          <button class="add-btn" id="addTryBtn">Add to bag</button>
+        </div>
+      </div>
+    </div>
+    <div class="picker">
+      <h3>Model <span>— 6 to choose from</span></h3>
+      <div class="model-grid">
+            <button class="model-thumb" data-pick-model="1" aria-label="Use Model 1, Ivory hijab">
+              <span class="thumb-img"><img src="assets/img-a7997dc4e8.jpg" alt="Model 1 wearing an ivory hijab" width="480" height="480" loading="lazy"></span>
+              <span class="thumb-name">Model 1</span>
+            </button>
+            <button class="model-thumb" data-pick-model="2" aria-label="Use Model 2, Black hijab">
+              <span class="thumb-img"><img src="assets/img-ca83b73a5c.jpg" alt="Model 2 wearing a black hijab" width="480" height="480" loading="lazy"></span>
+              <span class="thumb-name">Model 2</span>
+            </button>
+            <button class="model-thumb" data-pick-model="3" aria-label="Use Model 3, Taupe hijab">
+              <span class="thumb-img"><img src="assets/img-2616fea813.jpg" alt="Model 3 wearing a taupe hijab" width="480" height="480" loading="lazy"></span>
+              <span class="thumb-name">Model 3</span>
+            </button>
+            <button class="model-thumb" data-pick-model="4" aria-label="Use Model 4, Deep teal hijab">
+              <span class="thumb-img"><img src="assets/img-51afd3ee66.jpg" alt="Model 4 wearing a deep teal hijab" width="480" height="480" loading="lazy"></span>
+              <span class="thumb-name">Model 4</span>
+            </button>
+            <button class="model-thumb" data-pick-model="5" aria-label="Use Model 5, Warm brown hijab">
+              <span class="thumb-img"><img src="assets/img-7edcb4cd76.jpg" alt="Model 5 wearing a warm brown hijab" width="480" height="480" loading="lazy"></span>
+              <span class="thumb-name">Model 5</span>
+            </button>
+            <button class="model-thumb" data-pick-model="6" aria-label="Use Model 6, Champagne hijab">
+              <span class="thumb-img"><img src="assets/img-7ff9e7d144.jpg" alt="Model 6 wearing a champagne hijab" width="480" height="480" loading="lazy"></span>
+              <span class="thumb-name">Model 6</span>
+            </button>
+      </div>
+      <h3>Garments <span>— abayas &amp; gowns</span></h3>
+      <div class="thumb-grid">
+            <button class="thumb" data-pick-garment="1" data-model="1" data-name="Blush Sequin Gown" data-price="420" aria-label="Try Blush Sequin Gown, $420">
+              <span class="thumb-img"><img src="assets/img-5ebc9193c9.jpg" alt="Woman in an ivory hijab wearing a dusty blush-pink gown with silver sequin embroidery" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Blush Sequin Gown</span>
+              <span class="thumb-price">$420</span>
+            </button>
+            <button class="thumb" data-pick-garment="2" data-model="2" data-name="Olive Lace Abaya" data-price="340" aria-label="Try Olive Lace Abaya, $340">
+              <span class="thumb-img"><img src="assets/img-4717758983.jpg" alt="Woman in a black hijab wearing an olive abaya with black lace panels over a black dress" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Olive Lace Abaya</span>
+              <span class="thumb-price">$340</span>
+            </button>
+            <button class="thumb" data-pick-garment="3" data-model="3" data-name="Cream Floral Satin Abaya" data-price="360" aria-label="Try Cream Floral Satin Abaya, $360">
+              <span class="thumb-img"><img src="assets/img-4666eae895.jpg" alt="Woman in a taupe hijab wearing a cream satin floral abaya with tassel cuffs" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Cream Floral Satin Abaya</span>
+              <span class="thumb-price">$360</span>
+            </button>
+            <button class="thumb" data-pick-garment="4" data-model="4" data-name="Black Gold-Trim Abaya" data-price="380" aria-label="Try Black Gold-Trim Abaya, $380">
+              <span class="thumb-img"><img src="assets/img-7845c64e35.jpg" alt="Woman in a deep teal hijab wearing a black abaya with gold braid trim" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Black Gold-Trim Abaya</span>
+              <span class="thumb-price">$380</span>
+            </button>
+            <button class="thumb" data-pick-garment="5" data-model="5" data-name="Desert Paisley Abaya" data-price="330" aria-label="Try Desert Paisley Abaya, $330">
+              <span class="thumb-img"><img src="assets/img-4df0fec676.jpg" alt="Woman in a warm brown hijab wearing a cream and brown paisley abaya" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Desert Paisley Abaya</span>
+              <span class="thumb-price">$330</span>
+            </button>
+            <button class="thumb" data-pick-garment="6" data-model="6" data-name="Champagne Embroidered Gown" data-price="460" aria-label="Try Champagne Embroidered Gown, $460">
+              <span class="thumb-img"><img src="assets/img-25d1269e28.jpg" alt="Woman in a champagne hijab wearing a champagne satin gown with silver floral embroidery" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Champagne Embroidered Gown</span>
+              <span class="thumb-price">$460</span>
+            </button>
+            <button class="thumb" data-pick-garment="7" data-model="1" data-name="Grey Floral Abaya" data-price="320" aria-label="Try Grey Floral Abaya, $320">
+              <span class="thumb-img"><img src="assets/img-58e7edadb2.jpg" alt="Woman in an ivory hijab wearing a light grey floral abaya with dark trim" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Grey Floral Abaya</span>
+              <span class="thumb-price">$320</span>
+            </button>
+            <button class="thumb" data-pick-garment="8" data-model="6" data-name="Rose Silver-Sleeve Abaya" data-price="300" aria-label="Try Rose Silver-Sleeve Abaya, $300">
+              <span class="thumb-img"><img src="assets/img-b0e70b1394.jpg" alt="Woman in a champagne hijab wearing a dusty rose abaya with silver sleeve embroidery" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Rose Silver-Sleeve Abaya</span>
+              <span class="thumb-price">$300</span>
+            </button>
+            <button class="thumb" data-pick-garment="9" data-model="4" data-name="Teal Rust-Stripe Abaya" data-price="310" aria-label="Try Teal Rust-Stripe Abaya, $310">
+              <span class="thumb-img"><img src="assets/img-45b11aa3ba.jpg" alt="Woman in a deep teal hijab wearing a teal abaya with rust-orange stripes" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Teal Rust-Stripe Abaya</span>
+              <span class="thumb-price">$310</span>
+            </button>
+            <button class="thumb" data-pick-garment="10" data-model="3" data-name="Powder Blue Sequin Abaya" data-price="330" aria-label="Try Powder Blue Sequin Abaya, $330">
+              <span class="thumb-img"><img src="assets/img-521f035357.jpg" alt="Woman in a taupe hijab wearing a powder blue abaya with mint sequin trim" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Powder Blue Sequin Abaya</span>
+              <span class="thumb-price">$330</span>
+            </button>
+            <button class="thumb" data-pick-garment="11" data-model="2" data-name="Black Gold-Button Shirt Dress" data-price="290" aria-label="Try Black Gold-Button Shirt Dress, $290">
+              <span class="thumb-img"><img src="assets/img-cf65e14614.jpg" alt="Woman in a black hijab wearing a black shirt dress with gold buttons" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Black Gold-Button Shirt Dress</span>
+              <span class="thumb-price">$290</span>
+            </button>
+            <button class="thumb" data-pick-garment="12" data-model="5" data-name="Black &amp; Teal Two-Tone Abaya" data-price="320" aria-label="Try Black &amp; Teal Two-Tone Abaya, $320">
+              <span class="thumb-img"><img src="assets/img-e161ee0a7e.jpg" alt="Woman in a warm brown hijab wearing a black and teal two-tone abaya" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Black &amp; Teal Two-Tone Abaya</span>
+              <span class="thumb-price">$320</span>
+            </button>
+            <button class="thumb" data-pick-garment="13" data-model="1" data-name="Dusty Pink Satin Lace Abaya" data-price="350" aria-label="Try Dusty Pink Satin Lace Abaya, $350">
+              <span class="thumb-img"><img src="assets/img-aede0fad40.jpg" alt="Woman in an ivory hijab wearing a dusty pink satin abaya with lace panels" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Dusty Pink Satin Lace Abaya</span>
+              <span class="thumb-price">$350</span>
+            </button>
+            <button class="thumb" data-pick-garment="14" data-model="3" data-name="Mint Organza Embroidered Gown" data-price="440" aria-label="Try Mint Organza Embroidered Gown, $440">
+              <span class="thumb-img"><img src="assets/img-5ecd4fd012.jpg" alt="Woman in a taupe hijab wearing a blush organza gown with mint floral embroidery" width="900" height="1350" loading="lazy"></span>
+              <span class="thumb-name">Mint Organza Embroidered Gown</span>
+              <span class="thumb-price">$440</span>
+            </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="journal">
+  <div class="atelier">
+    <figure>
+      <img src="assets/img-00f6388e4e.jpg" alt="Gold HannaLee Couture label sewn inside a Hanara garment" width="900" height="1200" loading="lazy">
+    </figure>
+    <div>
+      <p class="kicker">Journal · Our Story</p>
+      <h2>A small house,<br>made in <em>limited runs</em>.</h2>
+      <p class="lede">Hanara Store begins small on purpose. Each collection is cut in a limited run, finished by hand, and offered in size and length options — so a garment fits the person wearing it, not the other way around. When a run sells out, it is gone.</p>
+      <ul>
+        <li><b>Size &amp; length</b><span>Choose both on every piece, to fit your silhouette.</span></li>
+        <li><b>Free exchanges</b><span>Wrong size or length? Exchange it free — no fuss.</span></li>
+        <li><b>Free adjustments</b><span>Sleeve and length adjustments are included with every order.</span></li>
+        <li><b>Limited runs</b><span>Small batches, made slowly — never mass-produced.</span></li>
+      </ul>
+    </div>
+  </div>
+    <div class="detail-strip" aria-label="Garment details, photographed as they are">
+      <figure><img src="assets/img-1e11ca815b.jpg" alt="Pale pink tassel and gold charm on the cuff of the Cream Floral Satin Abaya" width="900" height="1200" loading="lazy"><figcaption>Tassel cuff · Cream Floral Satin Abaya</figcaption></figure>
+      <figure><img src="assets/img-b747b36960.jpg" alt="Silver loop-and-diamond embroidery on the sleeve of the Rose Silver-Sleeve Abaya" width="900" height="1200" loading="lazy"><figcaption>Silver sleeve embroidery · Rose Silver-Sleeve Abaya</figcaption></figure>
+      <figure><img src="assets/img-46a575e7de.jpg" alt="Mint floral embroidery and beaded empire waist on the Mint Organza Gown" width="900" height="1200" loading="lazy"><figcaption>Mint organza embroidery · Mint Organza Gown</figcaption></figure>
+    </div>
+</section>
+
+<section class="section" id="guide">
+  <p class="kicker">Before you order</p>
+  <h2>Size, length &amp; <em>delivery</em></h2>
+  <div class="size-finder" id="sizeFinder">
+    <div>
+      <p class="kicker">Find your fit</p>
+      <h3>Your size, in seconds</h3>
+      <p class="sf-lede">Slide to your height and weight and choose how you like a garment to drape — we will recommend a size and length, then apply it everywhere with one tap.</p>
+      <div class="sf-row">
+        <label for="sfHeight">Height <output id="sfHeightOut" for="sfHeight"></output></label>
+        <input class="sf-range" type="range" id="sfHeight" min="145" max="200" step="1" value="170" aria-label="Your height in centimetres">
+      </div>
+      <div class="sf-row">
+        <label for="sfWeight">Weight <output id="sfWeightOut" for="sfWeight"></output></label>
+        <input class="sf-range" type="range" id="sfWeight" min="40" max="120" step="1" value="70" aria-label="Your weight in kilograms">
+      </div>
+      <div class="sf-fit" role="group" aria-label="Preferred fit">
+        <button data-fit="tailored">Tailored</button>
+        <button data-fit="regular" class="sel">Regular</button>
+        <button data-fit="relaxed">Relaxed</button>
+      </div>
+    </div>
+    <div class="sf-result" aria-live="polite">
+      <p class="sf-label">We recommend</p>
+      <p class="sf-size" id="sfSize">M</p>
+      <p class="sf-length" id="sfLength"></p>
+      <p class="sf-why" id="sfWhy"></p>
+      <button class="sf-apply" id="sfApply">Apply size M everywhere</button>
+    </div>
+  </div>
+  <div class="two-col">
+    <div>
+      <table>
+        <caption>Size &amp; length guide</caption>
+        <tr><th>Size</th><th>Bust</th><th>Garment length</th><th>US / EU</th></tr>
+        <tr><td>S</td><td>96 cm · 38 in</td><td>140 cm · 55 in</td><td>US 4–6 · EU 36–38</td></tr>
+        <tr><td>M</td><td>102 cm · 40 in</td><td>145 cm · 57 in</td><td>US 8–10 · EU 40–42</td></tr>
+        <tr><td>L</td><td>108 cm · 42.5 in</td><td>150 cm · 59 in</td><td>US 12–14 · EU 44–46</td></tr>
+        <tr><td>XL</td><td>114 cm · 45 in</td><td>155 cm · 61 in</td><td>US 16–18 · EU 48–50</td></tr>
+      </table>
+      <p class="table-note">Sample measurements for layout, to be confirmed against the real garments. Between sizes, or need a different length? Custom measurements and free length adjustments will be offered at launch.</p>
+    </div>
+    <div>
+      <table>
+        <caption>Shipping &amp; returns</caption>
+        <tr><th>Region</th><th>Delivery</th><th>Size &amp; length exchanges</th></tr>
+        <tr><td>Gulf (GCC)</td><td>2–4 working days</td><td>Free</td></tr>
+        <tr><td>Europe &amp; UK</td><td>3–5 working days</td><td>Free</td></tr>
+        <tr><td>United States</td><td>3–5 days express · 10–18 standard</td><td>Free</td></tr>
+        <tr><td>Rest of world</td><td>5–10 working days</td><td>Free</td></tr>
+      </table>
+      <p class="table-note">Sample terms for layout. Free worldwide shipping over $350, and size &amp; length exchanges are free in every region; duties and taxes will be stated before payment at checkout, never added afterwards.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <p class="kicker">Worn around the world</p>
+  <h2>From our <em>customers</em></h2>
+  <div class="reviews">
+    <figure class="review">
+      <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <blockquote>“The length options made all the difference — it arrived exactly to the ankle.”</blockquote>
+      <figcaption>Layla · United Arab Emirates</figcaption>
+    </figure>
+    <figure class="review">
+      <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <blockquote>“Opaque, beautifully finished, and the gold trim is even finer in person.”</blockquote>
+      <figcaption>Maryam · United Kingdom</figcaption>
+    </figure>
+    <figure class="review">
+      <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+      <blockquote>“Ordered the complete set for Eid. Sizing guidance was clear and delivery was fast.”</blockquote>
+      <figcaption>Fatimah · United States</figcaption>
+    </figure>
+  </div>
+  <p class="table-note">Sample reviews shown for layout — real customer reviews will appear here at launch.</p>
+</section>
+
+<section class="section" id="faq">
+  <p class="kicker">Questions</p>
+  <h2>Good to <em>know</em></h2>
+  <div class="faq">
+    <details>
+      <summary>How do I choose the right size?</summary>
+      <p>Use the size and length guide above, and choose by length first — modest garments are cut generously through the body. If you are between sizes, custom measurements will be offered at launch.</p>
+    </details>
+    <details>
+      <summary>Are the fabrics see-through?</summary>
+      <p>Opacity is stated on every piece. Abayas and gowns in this collection are lined or woven to be worn without an underlayer — the organza gown is fully lined — and anything sheer is labelled as such.</p>
+    </details>
+    <details>
+      <summary>Can a piece be adjusted?</summary>
+      <p>Yes — sleeve and length adjustments are included free with every order, and made-to-measure is available on selected pieces.</p>
+    </details>
+    <details>
+      <summary>What about customs and duties?</summary>
+      <p>Duties and taxes for your country will be calculated and shown before you pay at checkout, so the price you see is the price you pay.</p>
+    </details>
+    <details>
+      <summary>How do exchanges and returns work?</summary>
+      <p>Size and length exchanges are free in every region — if the fit isn’t right, we swap it. Unworn pieces can also be returned within 30 days.</p>
+    </details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="brand">hanara<small>Store</small></div>
+      <p>Hanara Store — a small house for abayas and gowns, made in limited runs and shipped worldwide.</p>
+      <div class="pay" aria-label="Payment methods at launch">
+        <span>VISA</span><span>MASTERCARD</span><span>AMEX</span><span>PAYPAL</span><span>APPLE PAY</span><span>SHOP PAY</span>
+      </div>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <a href="#runway">New Arrivals</a>
+      <a href="#looks">Clothing</a>
+      <a href="#tryon">The Fitting Room</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#journal">Journal</a>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <a href="#guide">Size &amp; Length Guide</a>
+      <a href="#guide">Shipping &amp; Returns</a>
+      <a href="#faq">Questions</a>
+      <a href="#reviews">Customer Reviews</a>
+    </div>
+    <div>
+      <h4>Concierge</h4>
+      <p>WhatsApp concierge for sizing and styling help opens at launch, alongside checkout.</p>
+      <p>Prices in USD, with AED, SAR and QAR display in the currency menu above.</p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span>Hanara Store · Sample — checkout opens at launch.</span>
+    <span>Free worldwide shipping over $350</span>
+  </div>
+</footer>
+
+<div class="qv" id="quickView" role="dialog" aria-modal="true" aria-label="Product quick view" hidden>
+  <div class="qv-card">
+    <div class="qv-media" id="qvMedia">
+      <img id="qvImg" src="assets/img-5ebc9193c9.jpg" alt="" width="480" height="600">
+      <button class="qv-wish" id="qvWish" data-wish-for="" aria-label="Save to wishlist" aria-pressed="false">♡</button>
+      <span class="qv-hint" id="qvHint">Pinch to zoom</span>
+      <div class="qv-zoom">
+        <button id="qvZoomOut" aria-label="Zoom out">−</button>
+        <button id="qvZoomReset" aria-label="Reset zoom">⤢</button>
+        <button id="qvZoomIn" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+    <div class="qv-body">
+      <p class="kicker" id="qvKicker">Hanara Store</p>
+      <h3 id="qvName"></h3>
+      <p class="qv-price" id="qvPrice"></p>
+      <p class="qv-desc" id="qvDesc"></p>
+      <p class="qv-label">Size &amp; length</p>
+      <div class="qv-sizes" id="qvSizes" role="group" aria-label="Choose a size"></div>
+      <button class="qv-add" id="qvAdd">Add to bag</button>
+      <p class="qv-note">Free size &amp; length exchanges · free shipping over $350</p>
+    </div>
+    <button class="qv-close" id="qvClose" aria-label="Close quick view">✕</button>
+  </div>
+</div>
+<aside class="wish-drawer" id="wishDrawer" aria-label="Wishlist" hidden>
+  <div class="drawer-head">
+    <h3>Wishlist</h3>
+    <button class="close-btn" id="closeWish" aria-label="Close wishlist">✕</button>
+  </div>
+  <div class="wish-items" id="wishItems"></div>
+  <p class="bag-note">Saved pieces stay here while you browse.</p>
+</aside>
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag" hidden>
+  <div class="drawer-head">
+    <h3>Your Bag</h3>
+    <button class="close-btn" id="closeBag" aria-label="Close bag">✕</button>
+  </div>
+  <div class="bag-items" id="bagItems"><p class="bag-empty">Your bag is empty.<br>Add a piece, a complete set, or a fitting-room piece.</p></div>
+  <div class="bag-foot">
+    <div class="bag-total"><span>Subtotal</span><span id="bagTotal">$0</span></div>
+    <button class="checkout-btn" disabled>Checkout opens at launch</button>
+    <p class="bag-note">Sample store — no payment is taken here yet.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastAction" hidden>View bag</button></div>
+
+<script>
+(function(){
+  "use strict";
+  var RATES = { USD:{r:1,s:"$"}, AED:{r:3.67,s:"AED "}, SAR:{r:3.75,s:"SAR "}, QAR:{r:3.64,s:"QAR "} };
+  var cur = "USD";
+  var money = function(v){
+    var c = RATES[cur], val = v * c.r;
+    return c.s + (cur === "USD" ? val.toFixed(2).replace(/\.00$/,"")
+                                : Math.round(val).toLocaleString("en-US"));
+  };
+
+  /* ---------- bag (in-memory for this sample) ---------- */
+  var bag = [];
+  var bagCount = document.getElementById("bagCount");
+  var bagItems = document.getElementById("bagItems");
+  var bagTotal = document.getElementById("bagTotal");
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg, withBag){
+    document.getElementById("toastMsg").textContent = msg;
+    document.getElementById("toastAction").hidden = !withBag;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, withBag ? 3600 : 2600);
+  }
+  function renderBag(){
+    bagCount.textContent = bag.length;
+    if(!bag.length){
+      bagItems.innerHTML = '<p class="bag-empty">Your bag is empty.<br>Add a piece, a complete set, or a fitting-room piece.</p>';
+    } else {
+      bagItems.innerHTML = "";
+      bag.forEach(function(item, idx){
+        var row = document.createElement("div");
+        row.className = "bag-item";
+        var left = document.createElement("div");
+        var strong = document.createElement("strong"); strong.textContent = item.name;
+        var span = document.createElement("span"); span.textContent = "Size " + item.size;
+        left.appendChild(strong); left.appendChild(span);
+        var right = document.createElement("div"); right.className = "right";
+        var price = document.createElement("div"); price.textContent = money(item.price);
+        var rm = document.createElement("button"); rm.className = "remove-btn"; rm.textContent = "Remove";
+        rm.addEventListener("click", function(){
+          var name = item.name;
+          row.classList.add("removing");
+          setTimeout(function(){
+            bag.splice(idx,1); renderBag();
+            showToast(name + " removed from your bag.");
+          }, reduced ? 0 : 240);
+        });
+        right.appendChild(price); right.appendChild(rm);
+        row.appendChild(left); row.appendChild(right);
+        bagItems.appendChild(row);
+      });
+    }
+    var total = bag.reduce(function(s,i){ return s + i.price; }, 0);
+    bagTotal.textContent = money(total);
+  }
+  function addToBag(name, size, price, sourceEl){
+    bag.push({name:name, size:size, price:price});
+    renderBag();
+    markAdded(sourceEl);
+    flyToBag(sourceEl);
+    showToast(name + " (size " + size + ") added to your bag.", true);
+  }
+  var drawer = document.getElementById("drawer");
+  var overlay = document.getElementById("overlay");
+  var drawerTimer = null;
+  function setDrawer(open){
+    clearTimeout(drawerTimer);
+    if(open){
+      drawer.hidden = false; overlay.hidden = false;
+      void drawer.offsetWidth;
+      drawer.classList.add("open"); overlay.classList.add("open");
+    } else {
+      drawer.classList.remove("open"); overlay.classList.remove("open");
+      drawerTimer = setTimeout(function(){ drawer.hidden = true; overlay.hidden = true; }, 420);
+    }
+  }
+  document.getElementById("openBag").addEventListener("click", function(){ setDrawer(true); });
+  document.getElementById("closeBag").addEventListener("click", function(){ setDrawer(false); });
+  overlay.addEventListener("click", function(){ setDrawer(false); });
+
+  /* ---------- runway ring: drag / swipe to rotate, with inertia ---------- */
+  var LOOKS = 6, current = 0, playing = true, timer = null;
+  var ring = document.getElementById("ring");
+  var stage = document.getElementById("stage");
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".card"));
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".look-panel"));
+  var ticks = Array.prototype.slice.call(document.querySelectorAll(".tick"));
+  var pauseBtn = document.getElementById("pauseBtn");
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var angle = 0;               /* continuous ring rotation, degrees */
+  var dragMoved = false;       /* suppress the click after a real drag */
+
+  function mod(n, m){ return ((n % m) + m) % m; }
+  function setRing(animate, inertia){
+    ring.classList.toggle("no-trans", !animate);
+    ring.classList.toggle("inertia", !!inertia);
+    ring.style.transform = "rotateY(" + angle + "deg)";
+  }
+  function setActive(i){
+    current = mod(i, LOOKS);
+    cards.forEach(function(card, idx){
+      var dist = Math.min(Math.abs(idx-current), LOOKS-Math.abs(idx-current));
+      card.classList.toggle("active", idx === current);
+      card.classList.toggle("dim", dist === 1);
+      card.classList.toggle("far", dist >= 2);
+    });
+    panels.forEach(function(p, idx){ p.classList.toggle("active", idx === current); });
+    ticks.forEach(function(t, idx){
+      t.classList.remove("active","paused");
+      if(idx === current){
+        void t.offsetWidth; /* restart progress bar */
+        t.classList.add("active");
+        if(!playing) t.classList.add("paused");
+      }
+    });
+  }
+  function restartAutoplay(){
+    clearInterval(timer);
+    if(playing && !reduced && !document.hidden){
+      timer = setInterval(function(){ stepLook(1); }, 5000);
+    }
+  }
+  function stepLook(dir){
+    angle -= dir * 60;
+    setActive(current + dir);
+    setRing(true);
+    closePopover();
+  }
+  function go(i){
+    /* rotate to look i by the shortest path from wherever the ring rests */
+    var base = -mod(i, LOOKS) * 60;
+    angle = base + Math.round((angle - base) / 360) * 360;
+    setActive(i);
+    setRing(true);
+    closePopover();
+    restartAutoplay();
+  }
+  function showLook(i){ go(i); }
+  document.getElementById("nextBtn").addEventListener("click", function(){ stepLook(1); restartAutoplay(); });
+  document.getElementById("prevBtn").addEventListener("click", function(){ stepLook(-1); restartAutoplay(); });
+  ticks.forEach(function(t, idx){ t.addEventListener("click", function(){ go(idx); }); });
+  cards.forEach(function(card, idx){
+    card.addEventListener("click", function(e){
+      if(dragMoved) return;
+      if(e.target.closest && e.target.closest(".pin")) return;
+      if(idx !== current){ go(idx); }
+      else {
+        var pin = card.querySelector(".pin");
+        if(pin) openPopover(pin);
+      }
+    });
+  });
+  pauseBtn.addEventListener("click", function(){
+    playing = !playing;
+    pauseBtn.textContent = playing ? "Pause" : "Play";
+    pauseBtn.setAttribute("aria-pressed", String(!playing));
+    ticks.forEach(function(t){ t.classList.toggle("paused", !playing && t.classList.contains("active")); });
+    restartAutoplay();
+    showToast(playing ? "Runway playing." : "Runway paused — drag to explore.");
+  });
+  if(reduced){ playing = false; pauseBtn.textContent = "Play"; }
+  stage.addEventListener("keydown", function(e){
+    if(e.key === "ArrowRight"){ stepLook(1); restartAutoplay(); }
+    if(e.key === "ArrowLeft"){ stepLook(-1); restartAutoplay(); }
+  });
+  document.addEventListener("visibilitychange", restartAutoplay);
+
+  /* pointer drag: finger or mouse, velocity tracked for the fling */
+  var drag = null;
+  var dragHint = document.getElementById("dragHint");
+  var dragCursor = document.getElementById("dragCursor");
+  stage.addEventListener("pointerdown", function(e){
+    if(e.target.closest && e.target.closest(".pin")) return;
+    if(e.pointerType === "mouse" && e.button !== 0) return;
+    drag = { id:e.pointerId, x:e.clientX, startAngle:angle,
+             lastX:e.clientX, lastT:performance.now(), vel:0, moved:false };
+    dragMoved = false;
+    try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+    clearInterval(timer);
+    closePopover();
+    ring.classList.add("no-trans");
+    ring.classList.remove("inertia");
+    stage.classList.add("dragging");
+    if(dragCursor) dragCursor.classList.add("pressing");
+  });
+  stage.addEventListener("pointermove", function(e){
+    if(dragCursor && e.pointerType === "mouse"){
+      var wrap = stage.parentElement.getBoundingClientRect();
+      dragCursor.style.left = (e.clientX - wrap.left) + "px";
+      dragCursor.style.top = (e.clientY - wrap.top) + "px";
+      dragCursor.classList.add("show");
+      var overPin = e.target.closest && e.target.closest(".pin");
+      var overActive = e.target.closest && e.target.closest(".card.active");
+      dragCursor.textContent = (overPin || overActive) && !drag ? "View" : "Drag";
+    }
+    if(!drag || e.pointerId !== drag.id) return;
+    var dx = e.clientX - drag.x;
+    if(Math.abs(dx) > 7) drag.moved = true;
+    var now = performance.now(), dt = Math.max(now - drag.lastT, 1);
+    var instVel = ((e.clientX - drag.lastX) * 0.34) / dt; /* deg per ms */
+    drag.vel = drag.vel * 0.72 + instVel * 0.28;
+    drag.lastX = e.clientX; drag.lastT = now;
+    angle = drag.startAngle + dx * 0.34;
+    setRing(false);
+    var nearest = mod(Math.round(-angle / 60), LOOKS);
+    if(nearest !== current) setActive(nearest);
+  });
+  function endDrag(e){
+    if(!drag || (e && e.pointerId !== drag.id)) return;
+    var wasMoved = drag.moved, vel = drag.vel;
+    drag = null;
+    stage.classList.remove("dragging");
+    if(dragCursor) dragCursor.classList.remove("pressing");
+    dragMoved = wasMoved;
+    setTimeout(function(){ dragMoved = false; }, 60);
+    if(wasMoved && dragHint) dragHint.classList.add("used");
+    /* inertia: project the fling, then settle on the nearest look */
+    var projected = reduced ? angle : angle + vel * 190;
+    angle = Math.round(projected / 60) * 60;
+    setActive(Math.round(-angle / 60));
+    setRing(true, Math.abs(vel) > 0.12 && !reduced);
+    restartAutoplay();
+  }
+  stage.addEventListener("pointerup", endDrag);
+  stage.addEventListener("pointercancel", endDrag);
+  stage.addEventListener("pointerleave", function(){
+    if(dragCursor) dragCursor.classList.remove("show");
+  });
+
+  setActive(0); setRing(false); restartAutoplay();
+
+
+  /* lookbook cards jump to that look on the runway */
+  document.querySelectorAll("[data-goto-look]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      go(parseInt(btn.getAttribute("data-goto-look"), 10) - 1);
+      document.getElementById("runway").scrollIntoView({behavior:"smooth"});
+    });
+  });
+
+  /* campaign slideshow: pure CSS Ken Burns, loops on its own; toggle pauses it */
+  var filmFrame = document.getElementById("filmFrame");
+  var filmToggle = document.getElementById("filmToggle");
+  filmToggle.addEventListener("click", function(){
+    var paused = filmFrame.classList.toggle("paused");
+    filmToggle.textContent = paused ? "\u25B6" : "\u275A\u275A";
+    filmToggle.setAttribute("aria-label", paused ? "Play slideshow" : "Pause slideshow");
+    filmToggle.setAttribute("aria-pressed", String(paused));
+    showToast(paused ? "Film paused." : "Film playing.");
+  });
+
+  /* pins open a product popover beside the model */
+  document.querySelectorAll(".pin").forEach(function(pin){
+    pin.addEventListener("pointerdown", function(e){ e.stopPropagation(); });
+    pin.addEventListener("click", function(e){
+      e.stopPropagation();
+      openPopover(pin);
+    });
+  });
+
+  /* sizes + add buttons in panels */
+  document.querySelectorAll(".product").forEach(function(product){
+    injectProductExtras(product);
+    product.querySelectorAll(".size").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        product.querySelectorAll(".size").forEach(function(b){ b.classList.remove("sel"); });
+        btn.classList.add("sel");
+      });
+    });
+    product.querySelector("[data-add]").addEventListener("click", function(){
+      var size = product.querySelector(".size.sel").getAttribute("data-size");
+      addToBag(product.getAttribute("data-name"), size, parseFloat(product.getAttribute("data-price")), this);
+    });
+  });
+  document.querySelectorAll("[data-bundle]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      addToBag(btn.getAttribute("data-name"), "M", parseFloat(btn.getAttribute("data-price")), btn);
+    });
+  });
+
+  /* ---------- fitting room: fourteen garments, six models ---------- */
+  var GARMENTS = 14, MODELS = 6;
+  var state = { garment:1, size:"M" };
+  function garmentThumb(i){
+    return document.querySelector('[data-pick-garment="' + i + '"]');
+  }
+  function modelOf(i){ return +garmentThumb(i).getAttribute("data-model"); }
+  function garmentInfo(i){
+    var el = garmentThumb(i);
+    return { name: el.getAttribute("data-name"),
+             price: parseFloat(el.getAttribute("data-price")) };
+  }
+  function garmentsOfModel(m){
+    var out = [];
+    for(var i = 1; i <= GARMENTS; i++) if(modelOf(i) === m) out.push(i);
+    return out;
+  }
+  function renderTryOn(dir){
+    document.querySelectorAll(".garment-layer").forEach(function(el){
+      el.classList.toggle("on", +el.getAttribute("data-garment") === state.garment);
+    });
+    document.querySelectorAll("[data-pick-model]").forEach(function(el){
+      el.classList.toggle("sel", +el.getAttribute("data-pick-model") === modelOf(state.garment));
+    });
+    document.querySelectorAll("[data-pick-garment]").forEach(function(el){
+      el.classList.toggle("sel", +el.getAttribute("data-pick-garment") === state.garment);
+    });
+    var info = garmentInfo(state.garment);
+    document.getElementById("tryNames").textContent =
+      info.name + " \u00B7 Model " + modelOf(state.garment);
+    document.getElementById("tryTotal").textContent = money(info.price);
+    if(dir && !reduced){
+      var layer = document.querySelector(".garment-layer.on");
+      if(layer){
+        var cls = dir > 0 ? "enter-r" : "enter-l";
+        layer.classList.remove("enter-r","enter-l");
+        void layer.offsetWidth;
+        layer.classList.add(cls);
+        setTimeout(function(){ layer.classList.remove(cls); }, 560);
+      }
+    }
+  }
+  function pickGarment(i, dir, quiet){
+    state.garment = mod(i - 1, GARMENTS) + 1;
+    renderTryOn(dir || 1);
+    if(!quiet){
+      var info = garmentInfo(state.garment);
+      showToast(info.name + " \u00B7 Model " + modelOf(state.garment) +
+                " \u00B7 " + money(info.price));
+    }
+  }
+  function cycleGarment(dir){ pickGarment(state.garment + dir, dir); }
+  function pickModel(m, dir){
+    m = mod(m - 1, MODELS) + 1;
+    var own = garmentsOfModel(m);
+    var next;
+    if(modelOf(state.garment) === m){
+      /* same model again: her next piece, so model and garment stay matched */
+      next = own[mod(own.indexOf(state.garment) + 1, own.length)];
+    } else {
+      next = own[0];
+    }
+    pickGarment(next, dir || 1);
+  }
+  function cycleModel(dir){ pickModel(modelOf(state.garment) + dir, dir); }
+  document.querySelectorAll("[data-pick-garment]").forEach(function(el){
+    el.addEventListener("click", function(){
+      pickGarment(+el.getAttribute("data-pick-garment"));
+    });
+  });
+  document.querySelectorAll("[data-pick-model]").forEach(function(el){
+    el.addEventListener("click", function(){
+      pickModel(+el.getAttribute("data-pick-model"));
+    });
+  });
+  document.querySelectorAll("[data-goto-fit]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      pickGarment(+btn.getAttribute("data-goto-fit"));
+      document.getElementById("tryon").scrollIntoView(
+        { behavior: reduced ? "auto" : "smooth" });
+    });
+  });
+  document.getElementById("shuffleBtn").addEventListener("click", function(){
+    var btn = this;
+    var stageEl = document.querySelector(".try-stage");
+    function randomGarment(){
+      var next = state.garment;
+      while(next === state.garment) next = 1 + Math.floor(Math.random() * GARMENTS);
+      state.garment = next;
+    }
+    if(reduced){
+      randomGarment(); renderTryOn();
+      showToast("Surprise piece: " + document.getElementById("tryNames").textContent);
+      return;
+    }
+    btn.disabled = true;
+    btn.textContent = "Shuffling\u2026";
+    stageEl.classList.add("shuffling");
+    var spins = 0;
+    var spinTimer = setInterval(function(){
+      randomGarment();
+      renderTryOn(spins % 2 ? -1 : 1);
+      spins++;
+      if(spins >= 7){
+        clearInterval(spinTimer);
+        stageEl.classList.remove("shuffling");
+        stageEl.classList.add("settle");
+        setTimeout(function(){ stageEl.classList.remove("settle"); }, 540);
+        btn.disabled = false;
+        btn.textContent = "Surprise me";
+        showToast("Surprise piece: " + document.getElementById("tryNames").textContent +
+                  " \u00B7 " + document.getElementById("tryTotal").textContent);
+      }
+    }, 105);
+  });
+  document.querySelectorAll("#trySizes .size").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll("#trySizes .size").forEach(function(b){ b.classList.remove("sel"); });
+      btn.classList.add("sel");
+      state.size = btn.getAttribute("data-size");
+    });
+  });
+  document.getElementById("addTryBtn").addEventListener("click", function(){
+    var info = garmentInfo(state.garment);
+    addToBag(info.name, state.size, info.price, this);
+  });
+  renderTryOn();
+  renderBag();
+
+  /* ---------- display currency (USD base, approximate Gulf rates) ---------- */
+  var priceEls = Array.prototype.slice.call(
+    document.querySelectorAll(".p-price,.thumb-price,.bundle-price s,.bundle-price strong"));
+  priceEls.forEach(function(el){
+    el.setAttribute("data-usd", parseFloat(el.textContent.replace(/[^0-9.]/g,"")));
+  });
+  document.getElementById("currency").addEventListener("change", function(){
+    cur = this.value;
+    priceEls.forEach(function(el){
+      el.textContent = money(parseFloat(el.getAttribute("data-usd")));
+    });
+    renderTryOn();
+    renderBag();
+    syncWishUI();
+    showToast("Prices now shown in " + cur + ".");
+  });
+
+  /* ---------- shared feedback: fly-to-bag, added state, toast action ---------- */
+  var toastAction = document.getElementById("toastAction");
+  if(toastAction) toastAction.addEventListener("click", function(){
+    toast.classList.remove("show");
+    setDrawer(true);
+  });
+  function markAdded(btn){
+    if(!btn) return;
+    var label = btn.textContent;
+    btn.classList.add("added");
+    btn.textContent = "Added ✓";
+    setTimeout(function(){ btn.classList.remove("added"); btn.textContent = label; }, 1300);
+  }
+  function flyToBag(sourceEl){
+    bagCount.classList.remove("bump"); void bagCount.offsetWidth;
+    bagCount.classList.add("bump");
+    if(reduced || !sourceEl) return;
+    var from = sourceEl.getBoundingClientRect();
+    var to = document.getElementById("openBag").getBoundingClientRect();
+    var dot = document.createElement("span");
+    dot.className = "fly-dot";
+    dot.style.left = (from.left + from.width/2) + "px";
+    dot.style.top = (from.top + from.height/2) + "px";
+    document.body.appendChild(dot);
+    var dx = (to.left + to.width/2) - (from.left + from.width/2);
+    var dy = (to.top + to.height/2) - (from.top + from.height/2);
+    var anim = dot.animate([
+      { transform:"translate(-50%,-50%) scale(1)", opacity:1 },
+      { transform:"translate(calc(-50% + " + (dx*0.55) + "px), calc(-50% + " + (dy - 70) + "px)) scale(.8)", opacity:1, offset:.55 },
+      { transform:"translate(calc(-50% + " + dx + "px), calc(-50% + " + dy + "px)) scale(.35)", opacity:.6 }
+    ], { duration:680, easing:"cubic-bezier(.22,.8,.3,1)" });
+    anim.onfinish = function(){ dot.remove(); };
+    setTimeout(function(){ dot.remove(); }, 900);
+  }
+
+  /* ---------- wishlist hearts ---------- */
+  var wishMap = {};
+  var wishDrawer = document.getElementById("wishDrawer");
+  var wishItems = document.getElementById("wishItems");
+  var wishCount = document.getElementById("wishCount");
+  function wishNames(){ return Object.keys(wishMap); }
+  function syncWishUI(){
+    var names = wishNames();
+    wishCount.textContent = names.length;
+    wishCount.hidden = names.length === 0;
+    document.querySelectorAll("[data-wish-for]").forEach(function(btn){
+      var on = !!wishMap[btn.getAttribute("data-wish-for")];
+      btn.classList.toggle("on", on);
+      btn.textContent = on ? "♥" : "♡";
+      btn.setAttribute("aria-pressed", String(on));
+    });
+    if(!names.length){
+      wishItems.innerHTML = '<p class="bag-empty">Nothing saved yet.<br>Tap the heart on any piece to keep it here.</p>';
+      return;
+    }
+    wishItems.innerHTML = "";
+    names.forEach(function(name){
+      var item = wishMap[name];
+      var row = document.createElement("div"); row.className = "wish-item";
+      var img = document.createElement("img"); img.src = item.img; img.alt = name;
+      var info = document.createElement("div"); info.className = "wi-info";
+      var strong = document.createElement("strong"); strong.textContent = name;
+      var price = document.createElement("span"); price.className = "wi-price";
+      price.textContent = money(item.price);
+      info.appendChild(strong); info.appendChild(price);
+      var actions = document.createElement("div"); actions.className = "wi-actions";
+      var add = document.createElement("button"); add.className = "wish-add"; add.textContent = "Add to bag";
+      add.addEventListener("click", function(){
+        var size = "M";
+        if(item.product){
+          var sel = item.product.querySelector(".size.sel");
+          if(sel) size = sel.getAttribute("data-size");
+        }
+        addToBag(name, size, item.price, add);
+      });
+      var rm = document.createElement("button"); rm.className = "remove-btn"; rm.textContent = "Remove";
+      rm.addEventListener("click", function(){
+        delete wishMap[name]; syncWishUI();
+        showToast(name + " removed from your wishlist.");
+      });
+      actions.appendChild(add); actions.appendChild(rm);
+      row.appendChild(img); row.appendChild(info); row.appendChild(actions);
+      wishItems.appendChild(row);
+    });
+  }
+  function toggleWish(product, btn){
+    var name = product.getAttribute("data-name");
+    if(wishMap[name]){
+      delete wishMap[name];
+      showToast(name + " removed from your wishlist.");
+    } else {
+      var img = product.querySelector(".p-thumb img");
+      wishMap[name] = { price:parseFloat(product.getAttribute("data-price")),
+                        img:img ? img.getAttribute("src") : "", product:product };
+      showToast(name + " saved to your wishlist ♥");
+      if(btn){ btn.classList.remove("pop"); void btn.offsetWidth; btn.classList.add("pop"); }
+    }
+    syncWishUI();
+  }
+  function injectProductExtras(product){
+    var name = product.getAttribute("data-name");
+    var thumb = product.querySelector(".p-thumb");
+    if(thumb){
+      thumb.setAttribute("title", "Quick view — " + name);
+      var heart = document.createElement("button");
+      heart.className = "wish-btn";
+      heart.setAttribute("data-wish-for", name);
+      heart.setAttribute("aria-label", "Save " + name + " to wishlist");
+      heart.setAttribute("aria-pressed", "false");
+      heart.textContent = "♡";
+      heart.addEventListener("click", function(e){
+        e.stopPropagation();
+        toggleWish(product, heart);
+      });
+      thumb.appendChild(heart);
+      thumb.addEventListener("click", function(){ openQuickView(product); });
+    }
+    var row = product.querySelector(".p-row");
+    if(row){
+      var link = document.createElement("button");
+      link.className = "qv-link";
+      link.textContent = "Quick view";
+      link.setAttribute("aria-label", "Quick view " + name);
+      link.addEventListener("click", function(){ openQuickView(product); });
+      row.appendChild(link);
+    }
+  }
+  var wishTimer = null;
+  function setWishDrawer(open){
+    clearTimeout(wishTimer);
+    if(open){
+      syncWishUI();
+      wishDrawer.hidden = false; overlay.hidden = false;
+      void wishDrawer.offsetWidth;
+      wishDrawer.classList.add("open"); overlay.classList.add("open");
+      document.body.classList.add("locked");
+    } else {
+      wishDrawer.classList.remove("open");
+      if(!drawer.classList.contains("open")) overlay.classList.remove("open");
+      document.body.classList.remove("locked");
+      wishTimer = setTimeout(function(){
+        wishDrawer.hidden = true;
+        if(!drawer.classList.contains("open")) overlay.hidden = true;
+      }, 440);
+    }
+  }
+  document.getElementById("openWish").addEventListener("click", function(){ setWishDrawer(true); });
+  document.getElementById("closeWish").addEventListener("click", function(){ setWishDrawer(false); });
+  overlay.addEventListener("click", function(){ setWishDrawer(false); });
+  document.getElementById("openBag").addEventListener("click", function(){
+    document.body.classList.add("locked");
+    toast.classList.remove("show");
+  });
+  document.getElementById("closeBag").addEventListener("click", function(){
+    document.body.classList.remove("locked");
+  });
+  syncWishUI();
+
+  /* ---------- pin popover ---------- */
+  var pop = document.getElementById("pinPop");
+  var popProduct = null, popSize = "M";
+  var popTimer = null;
+  function closePopover(){
+    if(!pop || pop.hidden) return;
+    pop.classList.remove("open");
+    clearTimeout(popTimer);
+    popTimer = setTimeout(function(){ pop.hidden = true; }, reduced ? 0 : 300);
+  }
+  function openPopover(pin){
+    var panel = panels[current];
+    var product = panel.querySelector('[data-product="' + pin.getAttribute("data-pin") + '"]');
+    if(!product || !pop) return;
+    popProduct = product;
+    var name = product.getAttribute("data-name");
+    var price = parseFloat(product.getAttribute("data-price"));
+    var img = product.querySelector(".p-thumb img");
+    var desc = product.querySelector(".p-info p");
+    document.getElementById("popImg").src = img ? img.getAttribute("src") : "";
+    document.getElementById("popImg").alt = name;
+    document.getElementById("popName").textContent = name;
+    document.getElementById("popPrice").textContent = money(price);
+    document.getElementById("popDesc").textContent = desc ? desc.textContent : "";
+    var heart = document.getElementById("popWish");
+    heart.setAttribute("data-wish-for", name);
+    var sizesBox = document.getElementById("popSizes");
+    sizesBox.innerHTML = "";
+    popSize = product.querySelector(".size.sel").getAttribute("data-size");
+    product.querySelectorAll(".size").forEach(function(s){
+      var b = document.createElement("button");
+      b.className = "size" + (s.getAttribute("data-size") === popSize ? " sel" : "");
+      b.textContent = s.getAttribute("data-size");
+      b.addEventListener("click", function(){
+        popSize = s.getAttribute("data-size");
+        sizesBox.querySelectorAll(".size").forEach(function(x){ x.classList.remove("sel"); });
+        b.classList.add("sel");
+        product.querySelectorAll(".size").forEach(function(x){
+          x.classList.toggle("sel", x.getAttribute("data-size") === popSize);
+        });
+      });
+      sizesBox.appendChild(b);
+    });
+    syncWishUI();
+    toast.classList.remove("show");
+    stage.parentElement.classList.add("reveal-done");
+    clearTimeout(popTimer);
+    pop.hidden = false;
+    void pop.offsetWidth;
+    pop.classList.add("open");
+    /* anchor near the pin, clamped inside the stage */
+    var wrap = stage.parentElement.getBoundingClientRect();
+    var pinRect = pin.getBoundingClientRect();
+    var cx = pinRect.left + pinRect.width/2 - wrap.left;
+    var cy = pinRect.top + pinRect.height/2 - wrap.top;
+    var half = Math.min(150, wrap.width/2 - 8);
+    var x = Math.max(half, Math.min(wrap.width - half, cx));
+    var popH = pop.offsetHeight || 300;
+    var above = cy > wrap.height * 0.52;
+    var y = above ? Math.max(8, cy - popH - 22) : Math.min(wrap.height - popH - 8, cy + 26);
+    pop.style.setProperty("--pop-x", x + "px");
+    pop.style.setProperty("--pop-y", y + "px");
+    pop.classList.toggle("above", above);
+    product.classList.add("flash");
+    setTimeout(function(){ product.classList.remove("flash"); }, 1400);
+  }
+  document.getElementById("popClose").addEventListener("click", closePopover);
+  document.getElementById("popWish").addEventListener("click", function(){
+    if(popProduct) toggleWish(popProduct, this);
+  });
+  document.getElementById("popAdd").addEventListener("click", function(){
+    if(!popProduct) return;
+    addToBag(popProduct.getAttribute("data-name"), popSize,
+             parseFloat(popProduct.getAttribute("data-price")), this);
+    setTimeout(closePopover, 420);
+  });
+  document.getElementById("popView").addEventListener("click", function(){
+    if(popProduct){ var p = popProduct; closePopover(); openQuickView(p); }
+  });
+  document.addEventListener("click", function(e){
+    if(pop.classList.contains("open") &&
+       !(e.target.closest && (e.target.closest(".pin-pop") || e.target.closest(".stage")))){
+      closePopover();
+    }
+  });
+
+  /* ---------- quick view with pinch / drag zoom ---------- */
+  var qv = document.getElementById("quickView");
+  var qvMedia = document.getElementById("qvMedia");
+  var qvImg = document.getElementById("qvImg");
+  var qvProduct = null, qvSize = "M", qvReturnFocus = null;
+  var zoom = { scale:1, x:0, y:0 };
+  function applyZoom(){
+    var w = qvMedia.clientWidth, h = qvMedia.clientHeight;
+    var maxX = Math.max(0, (zoom.scale - 1) * w / 2);
+    var maxY = Math.max(0, (zoom.scale - 1) * h / 2);
+    zoom.x = Math.max(-maxX, Math.min(maxX, zoom.x));
+    zoom.y = Math.max(-maxY, Math.min(maxY, zoom.y));
+    qvImg.style.transform = "translate(" + zoom.x + "px," + zoom.y + "px) scale(" + zoom.scale + ")";
+    document.getElementById("qvHint").textContent =
+      zoom.scale > 1.02 ? "Drag to explore" : "Pinch to zoom";
+  }
+  function setZoom(scale, animate){
+    zoom.scale = Math.max(1, Math.min(3.5, scale));
+    if(zoom.scale <= 1.01){ zoom.scale = 1; zoom.x = 0; zoom.y = 0; }
+    qvImg.style.transition = (animate && !reduced) ? "transform .38s cubic-bezier(.22,.8,.24,1)" : "none";
+    applyZoom();
+  }
+  function openQuickView(product){
+    qvProduct = product;
+    qvReturnFocus = document.activeElement;
+    var name = product.getAttribute("data-name");
+    var img = product.querySelector(".p-thumb img");
+    var desc = product.querySelector(".p-info p");
+    qvImg.src = img ? img.getAttribute("src") : "";
+    qvImg.alt = name;
+    document.getElementById("qvName").textContent = name;
+    document.getElementById("qvPrice").textContent = money(parseFloat(product.getAttribute("data-price")));
+    document.getElementById("qvDesc").textContent = desc ? desc.textContent : "";
+    var panel = product.closest(".look-panel");
+    document.getElementById("qvKicker").textContent =
+      panel ? panel.querySelector(".look-kicker").textContent + " · " + panel.querySelector("h3").textContent : "Hanara Store";
+    var heart = document.getElementById("qvWish");
+    heart.setAttribute("data-wish-for", name);
+    heart.setAttribute("aria-label", "Save " + name + " to wishlist");
+    var sizesBox = document.getElementById("qvSizes");
+    sizesBox.innerHTML = "";
+    qvSize = product.querySelector(".size.sel").getAttribute("data-size");
+    product.querySelectorAll(".size").forEach(function(s){
+      var b = document.createElement("button");
+      b.className = "size" + (s.getAttribute("data-size") === qvSize ? " sel" : "");
+      b.textContent = s.getAttribute("data-size");
+      b.addEventListener("click", function(){
+        qvSize = s.getAttribute("data-size");
+        sizesBox.querySelectorAll(".size").forEach(function(x){ x.classList.remove("sel"); });
+        b.classList.add("sel");
+        product.querySelectorAll(".size").forEach(function(x){
+          x.classList.toggle("sel", x.getAttribute("data-size") === qvSize);
+        });
+      });
+      sizesBox.appendChild(b);
+    });
+    syncWishUI();
+    toast.classList.remove("show");
+    zoom.scale = 1; zoom.x = 0; zoom.y = 0;
+    qv.hidden = false;
+    void qv.offsetWidth;
+    qv.classList.add("open");
+    document.body.classList.add("locked");
+    applyZoom();
+    document.getElementById("qvClose").focus();
+  }
+  function closeQuickView(){
+    qv.classList.remove("open");
+    document.body.classList.remove("locked");
+    setTimeout(function(){ qv.hidden = true; }, reduced ? 0 : 320);
+    if(qvReturnFocus && qvReturnFocus.focus) qvReturnFocus.focus();
+  }
+  document.getElementById("qvClose").addEventListener("click", closeQuickView);
+  qv.addEventListener("click", function(e){ if(e.target === qv) closeQuickView(); });
+  document.getElementById("qvWish").addEventListener("click", function(){
+    if(qvProduct) toggleWish(qvProduct, this);
+  });
+  document.getElementById("qvAdd").addEventListener("click", function(){
+    if(!qvProduct) return;
+    addToBag(qvProduct.getAttribute("data-name"), qvSize,
+             parseFloat(qvProduct.getAttribute("data-price")), this);
+    setTimeout(closeQuickView, 460);
+  });
+  document.getElementById("qvZoomIn").addEventListener("click", function(){ setZoom(zoom.scale + 0.6, true); });
+  document.getElementById("qvZoomOut").addEventListener("click", function(){ setZoom(zoom.scale - 0.6, true); });
+  document.getElementById("qvZoomReset").addEventListener("click", function(){ setZoom(1, true); });
+
+  var qvPointers = {};
+  var pinchStart = null, panStart = null, lastTap = 0;
+  qvMedia.addEventListener("pointerdown", function(e){
+    if(e.target.closest && e.target.closest("button")) return;
+    qvPointers[e.pointerId] = { x:e.clientX, y:e.clientY };
+    try{ qvMedia.setPointerCapture(e.pointerId); }catch(err){}
+    qvImg.style.transition = "none";
+    qvMedia.classList.add("dragging");
+    var pts = Object.keys(qvPointers);
+    if(pts.length === 2){
+      var a = qvPointers[pts[0]], b = qvPointers[pts[1]];
+      pinchStart = { dist:Math.hypot(a.x-b.x, a.y-b.y), scale:zoom.scale,
+                     mx:(a.x+b.x)/2, my:(a.y+b.y)/2, x:zoom.x, y:zoom.y };
+      panStart = null;
+    } else {
+      panStart = { x:e.clientX, y:e.clientY, zx:zoom.x, zy:zoom.y, moved:false };
+    }
+  });
+  qvMedia.addEventListener("pointermove", function(e){
+    if(!qvPointers[e.pointerId]) return;
+    qvPointers[e.pointerId] = { x:e.clientX, y:e.clientY };
+    var pts = Object.keys(qvPointers);
+    if(pts.length === 2 && pinchStart){
+      var a = qvPointers[pts[0]], b = qvPointers[pts[1]];
+      var dist = Math.hypot(a.x-b.x, a.y-b.y);
+      zoom.scale = Math.max(1, Math.min(3.5, pinchStart.scale * dist / Math.max(pinchStart.dist, 1)));
+      zoom.x = pinchStart.x + ((a.x+b.x)/2 - pinchStart.mx);
+      zoom.y = pinchStart.y + ((a.y+b.y)/2 - pinchStart.my);
+      if(zoom.scale <= 1.01){ zoom.scale = 1; zoom.x = 0; zoom.y = 0; }
+      applyZoom();
+    } else if(panStart && zoom.scale > 1){
+      var dx = e.clientX - panStart.x, dy = e.clientY - panStart.y;
+      if(Math.abs(dx) + Math.abs(dy) > 4) panStart.moved = true;
+      zoom.x = panStart.zx + dx;
+      zoom.y = panStart.zy + dy;
+      applyZoom();
+    }
+  });
+  function qvPointerEnd(e){
+    var wasTap = panStart && !panStart.moved && Object.keys(qvPointers).length === 1;
+    delete qvPointers[e.pointerId];
+    if(Object.keys(qvPointers).length < 2) pinchStart = null;
+    if(Object.keys(qvPointers).length === 0){
+      qvMedia.classList.remove("dragging");
+      if(wasTap && e.type === "pointerup"){
+        var now = performance.now();
+        if(now - lastTap < 330){
+          setZoom(zoom.scale > 1.05 ? 1 : 2.2, true);
+          lastTap = 0;
+        } else lastTap = now;
+      }
+      panStart = null;
+    }
+  }
+  qvMedia.addEventListener("pointerup", qvPointerEnd);
+  qvMedia.addEventListener("pointercancel", qvPointerEnd);
+  qvMedia.addEventListener("wheel", function(e){
+    e.preventDefault();
+    setZoom(zoom.scale + (e.deltaY < 0 ? 0.25 : -0.25), false);
+  }, { passive:false });
+
+  document.addEventListener("keydown", function(e){
+    if(e.key !== "Escape") return;
+    closePopover();
+    if(qv.classList.contains("open")) closeQuickView();
+    if(wishDrawer.classList.contains("open")) setWishDrawer(false);
+    if(drawer.classList.contains("open")){ setDrawer(false); document.body.classList.remove("locked"); }
+  });
+
+  /* ---------- fitting room: swipe garment / model, arrows ---------- */
+  var tryFrame = document.querySelector(".try-stage .frame");
+  document.querySelectorAll("[data-swipe]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var parts = btn.getAttribute("data-swipe").split("-");
+      var dir = parts[1] === "next" ? 1 : -1;
+      if(parts[0] === "garment") cycleGarment(dir); else cycleModel(dir);
+    });
+  });
+  if(tryFrame){
+    tryFrame.setAttribute("tabindex", "0");
+    tryFrame.setAttribute("aria-label", "Fitting room model. Swipe the top half to change the garment, the bottom half to change the model.");
+    tryFrame.addEventListener("keydown", function(e){
+      if(e.key === "ArrowRight"){ if(e.shiftKey) cycleModel(1); else cycleGarment(1); }
+      if(e.key === "ArrowLeft"){ if(e.shiftKey) cycleModel(-1); else cycleGarment(-1); }
+    });
+    var swipe = null;
+    tryFrame.addEventListener("pointerdown", function(e){
+      if(e.target.closest && e.target.closest(".swipe-btn")) return;
+      var rect = tryFrame.getBoundingClientRect();
+      var part = (e.clientY - rect.top) / rect.height < 0.53 ? "garment" : "model";
+      swipe = { id:e.pointerId, x:e.clientX, part:part, moved:false };
+      try{ tryFrame.setPointerCapture(e.pointerId); }catch(err){}
+      tryFrame.classList.add("dragging");
+    });
+    tryFrame.addEventListener("pointermove", function(e){
+      if(!swipe || e.pointerId !== swipe.id) return;
+      var dx = e.clientX - swipe.x;
+      if(Math.abs(dx) > 6) swipe.moved = true;
+      var layer = tryFrame.querySelector(".garment-layer.on");
+      if(layer && !reduced){
+        layer.style.transition = "none";
+        layer.style.transform = "translateX(" + (dx * 0.42) + "px)";
+        layer.style.opacity = String(Math.max(0.45, 1 - Math.abs(dx) / 340));
+      }
+    });
+    function endSwipe(e){
+      if(!swipe || e.pointerId !== swipe.id) return;
+      var dx = e.clientX - swipe.x, part = swipe.part;
+      swipe = null;
+      tryFrame.classList.remove("dragging");
+      tryFrame.querySelectorAll(".layer").forEach(function(layer){
+        layer.style.transition = ""; layer.style.transform = ""; layer.style.opacity = "";
+      });
+      if(Math.abs(dx) > 46){
+        var dir = dx < 0 ? 1 : -1;
+        if(part === "garment") cycleGarment(dir); else cycleModel(dir);
+      }
+    }
+    tryFrame.addEventListener("pointerup", endSwipe);
+    tryFrame.addEventListener("pointercancel", endSwipe);
+  }
+
+  /* ---------- hero parallax: pointer, finger and scroll ---------- */
+  var heroMedia = document.getElementById("heroMedia");
+  if(heroMedia && !reduced){
+    var heroFigs = heroMedia.querySelectorAll("figure");
+    var heroCopy = heroMedia.querySelector(".hero-copy");
+    var target = { x:0, y:0 }, pos = { x:0, y:0 }, heroVisible = true;
+    function heroPoint(clientX, clientY){
+      var rect = heroMedia.getBoundingClientRect();
+      target.x = Math.max(-1, Math.min(1, ((clientX - rect.left) / rect.width - 0.5) * 2));
+      target.y = Math.max(-1, Math.min(1, ((clientY - rect.top) / rect.height - 0.5) * 2));
+    }
+    heroMedia.addEventListener("pointermove", function(e){
+      if(e.pointerType === "mouse") heroPoint(e.clientX, e.clientY);
+    });
+    heroMedia.addEventListener("pointerleave", function(){ target.x = 0; target.y = 0; });
+    heroMedia.addEventListener("touchmove", function(e){
+      if(e.touches.length) heroPoint(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive:true });
+    if("IntersectionObserver" in window){
+      new IntersectionObserver(function(entries){
+        heroVisible = entries[0].isIntersecting;
+      }).observe(heroMedia);
+    }
+    (function heroLoop(){
+      requestAnimationFrame(heroLoop);
+      if(!heroVisible) return;
+      pos.x += (target.x - pos.x) * 0.055;
+      pos.y += (target.y - pos.y) * 0.055;
+      var scrollShift = Math.min(window.scrollY, heroMedia.offsetHeight) * 0.045;
+      if(heroFigs[0]) heroFigs[0].style.transform =
+        "translate3d(" + (pos.x * -13) + "px," + (pos.y * -8 + scrollShift) + "px,0) scale(1.045)";
+      if(heroFigs[1]) heroFigs[1].style.transform =
+        "translate3d(" + (pos.x * 15) + "px," + (pos.y * -11 + scrollShift * 0.55) + "px,0) scale(1.045)";
+      if(heroCopy) heroCopy.style.transform =
+        "translate3d(" + (pos.x * 7) + "px," + (pos.y * 5) + "px,0)";
+    })();
+  }
+
+  /* ---------- scroll: progress bar, header shadow, atelier drift ---------- */
+  var progress = document.getElementById("scrollProgress");
+  var headerEl = document.querySelector("header");
+  var atelierImg = document.querySelector(".atelier figure img");
+  var scrollTicking = false;
+  function onScroll(){
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    if(progress) progress.style.transform =
+      "scaleX(" + (max > 0 ? Math.min(window.scrollY / max, 1) : 0) + ")";
+    if(headerEl) headerEl.classList.toggle("scrolled", window.scrollY > 24);
+    if(atelierImg && !reduced){
+      var rect = atelierImg.getBoundingClientRect();
+      if(rect.bottom > 0 && rect.top < window.innerHeight){
+        var ratio = (rect.top + rect.height/2 - window.innerHeight/2) / window.innerHeight;
+        atelierImg.style.transform =
+          "translateY(" + (ratio * -22) + "px) scale(1.09)";
+      }
+    }
+    scrollTicking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!scrollTicking){ scrollTicking = true; requestAnimationFrame(onScroll); }
+  }, { passive:true });
+  onScroll();
+
+  /* ---------- reveal on scroll (CSS scroll-driven; see stylesheet) ---------- */
+  if(!reduced){
+    var collect = function(selector, variant){
+      document.querySelectorAll(selector).forEach(function(el, i){
+        el.classList.add("reveal");
+        if(variant) el.classList.add(variant);
+        var start = (i % 6) * 3;
+        el.style.animationRange = "entry " + start + "% entry " + (45 + start) + "%";
+      });
+    };
+    collect(".statement");
+    collect(".trust");
+    collect(".video-band > *");
+    collect(".runway-head");
+    collect(".stage-wrap", "from-left");
+    collect(".panel", "from-right");
+    collect("#lookbook .kicker, #lookbook h2, #lookbook .lede");
+    collect(".lookbook-card");
+    collect(".tryon .kicker, .tryon h2, .tryon .lede");
+    collect(".try-stage", "from-left");
+    collect(".picker", "from-right");
+    collect(".atelier figure", "from-left");
+    collect(".atelier > div", "from-right");
+    collect("#guide .kicker, #guide h2");
+    collect(".size-finder");
+    collect(".two-col > div");
+    collect("#reviews .kicker, #reviews h2");
+    collect(".review");
+    collect("#faq .kicker, #faq h2");
+    collect(".faq details");
+    collect(".foot-grid > div");
+  }
+
+  /* ---------- interactive size finder ---------- */
+  var sfHeight = document.getElementById("sfHeight");
+  if(sfHeight){
+    var sfWeight = document.getElementById("sfWeight");
+    var sfFit = "regular";
+    var SIZES = ["S","M","L","XL"];
+    var LENGTHS = [140,145,150,155];
+    var sfCurrent = "M";
+    function paintRange(input){
+      var pct = (input.value - input.min) / (input.max - input.min) * 100;
+      input.style.setProperty("--fill", pct + "%");
+    }
+    function recommend(){
+      var h = +sfHeight.value, w = +sfWeight.value;
+      paintRange(sfHeight); paintRange(sfWeight);
+      document.getElementById("sfHeightOut").innerHTML =
+        h + ' <small>cm · ' + Math.floor(h/2.54/12) + "′" + Math.round((h/2.54) % 12) + '″</small>';
+      document.getElementById("sfWeightOut").innerHTML =
+        w + ' <small>kg · ' + Math.round(w * 2.2046) + ' lb</small>';
+      var bmi = w / Math.pow(h/100, 2);
+      var idx = bmi < 19.5 ? 0 : bmi < 25 ? 1 : bmi < 29 ? 2 : 3;
+      if(sfFit === "relaxed") idx = Math.min(3, idx + (bmi > 23.5 ? 1 : 0));
+      if(sfFit === "tailored") idx = Math.max(0, idx - (bmi < 22 ? 1 : 0));
+      if(h >= 188) idx = Math.min(3, idx + 1);
+      if(h <= 152) idx = Math.max(0, idx - 1);
+      var length = LENGTHS.reduce(function(best, L){
+        return Math.abs(L - (h - 25)) < Math.abs(best - (h - 25)) ? L : best;
+      }, 145);
+      var sizeEl = document.getElementById("sfSize");
+      if(SIZES[idx] !== sfCurrent){
+        sfCurrent = SIZES[idx];
+        sizeEl.textContent = sfCurrent;
+        sizeEl.classList.remove("pop"); void sizeEl.offsetWidth;
+        sizeEl.classList.add("pop");
+      }
+      document.getElementById("sfLength").innerHTML =
+        "Length <b>" + length + " cm · " + Math.round(length/2.54) + " in</b> — from your height, chosen separately from size";
+      document.getElementById("sfWhy").textContent =
+        "For " + h + " cm and " + w + " kg with a " + sfFit + " fit, size " + sfCurrent +
+        " in a " + length + " cm length drapes to the ankle without pooling. Between sizes? Exchanges are free.";
+      document.getElementById("sfApply").textContent = "Apply size " + sfCurrent + " everywhere";
+    }
+    sfHeight.addEventListener("input", recommend);
+    sfWeight.addEventListener("input", recommend);
+    document.querySelectorAll("[data-fit]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        document.querySelectorAll("[data-fit]").forEach(function(b){ b.classList.remove("sel"); });
+        btn.classList.add("sel");
+        sfFit = btn.getAttribute("data-fit");
+        recommend();
+      });
+    });
+    document.getElementById("sfApply").addEventListener("click", function(){
+      document.querySelectorAll(".product .sizes, #trySizes").forEach(function(group){
+        var match = null;
+        group.querySelectorAll(".size").forEach(function(b){
+          if(b.getAttribute("data-size") === sfCurrent) match = b;
+        });
+        if(match){
+          group.querySelectorAll(".size").forEach(function(b){ b.classList.remove("sel"); });
+          match.classList.add("sel");
+        }
+      });
+      state.size = sfCurrent;
+      showToast("Size " + sfCurrent + " applied to every piece and the Fitting Room.");
+      document.getElementById("runway").scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+    });
+    recommend();
+  }
+
+})();
+</script>
+</body>
+</html>
